@@ -1,0 +1,686 @@
+<?xml version="1.0"?>
+<gpx xmlns="http://www.topografix.com/GPX/1/1" version="1.1" creator="Walkhighlands">
+<metadata>
+	<desc>GPX file from Walkhighlands; file is copyright Walkhighlands and must not be publicly shared on other websites. Do not remove this notice.</desc>
+	<copyright author="Walkhighlands"><year>2019</year></copyright>
+</metadata>
+<rte>
+<name>An Caisteal and Beinn a&#039;Chròin, near Crianlarich</name>
+<rtept lat="56.3790356317767" lon="-4.64255158721245">
+<ele>176.222014492871</ele>
+<name>AC-001</name>
+</rtept>
+<rtept lat="56.3787057769457" lon="-4.64103355965385">
+<ele>180.049733283317</ele>
+<name>AC-002</name>
+</rtept>
+<rtept lat="56.3782512190824" lon="-4.64152855689697">
+<ele>178.371219341397</ele>
+<name>AC-003</name>
+</rtept>
+<rtept lat="56.3771544713699" lon="-4.64035760462704">
+<ele>188.150175862789</ele>
+<name>AC-004</name>
+</rtept>
+<rtept lat="56.3765334022269" lon="-4.63989347039757">
+<ele>193.048011570358</ele>
+<name>AC-005</name>
+</rtept>
+<rtept lat="56.375840486713" lon="-4.63841363301996">
+<ele>193.615176836956</ele>
+<name>AC-006</name>
+</rtept>
+<rtept lat="56.3749882879151" lon="-4.63755454554382">
+<ele>201.225042504442</ele>
+<name>AC-007</name>
+</rtept>
+<rtept lat="56.3747001873566" lon="-4.63736617713783">
+<ele>204.080160395741</ele>
+<name>AC-008</name>
+</rtept>
+<rtept lat="56.3747871934774" lon="-4.63657203793649">
+<ele>202.962160395741</ele>
+<name>AC-009</name>
+</rtept>
+<rtept lat="56.3743823812498" lon="-4.63582814654435">
+<ele>211.026630435836</ele>
+<name>AC-010</name>
+</rtept>
+<rtept lat="56.3739035366807" lon="-4.63526866407446">
+<ele>215.940630435836</ele>
+<name>AC-011</name>
+</rtept>
+<rtept lat="56.3737235232912" lon="-4.63439293304084">
+<ele>221.216645902872</ele>
+<name>AC-012</name>
+</rtept>
+<rtept lat="56.3730148517402" lon="-4.63310172252075">
+<ele>227.56312946167</ele>
+<name>AC-013</name>
+</rtept>
+<rtept lat="56.3726410521786" lon="-4.6330969841151">
+<ele>232.165659421563</ele>
+<name>AC-014</name>
+</rtept>
+<rtept lat="56.3720388693541" lon="-4.63222941522838">
+<ele>230.210286490972</ele>
+<name>AC-015</name>
+</rtept>
+<rtept lat="56.3711426298513" lon="-4.63151652092273">
+<ele>244.141402349588</ele>
+<name>AC-016</name>
+</rtept>
+<rtept lat="56.3708930755545" lon="-4.63069762244323">
+<ele>246.48252794463</ele>
+<name>AC-017</name>
+</rtept>
+<rtept lat="56.3701201908254" lon="-4.6293811011401">
+<ele>259.948995385275</ele>
+<name>AC-018</name>
+</rtept>
+<rtept lat="56.3696837429474" lon="-4.62885545630506">
+<ele>267.821778302512</ele>
+<name>AC-019</name>
+</rtept>
+<rtept lat="56.3688528197963" lon="-4.62931178862738">
+<ele>282.451368996105</ele>
+<name>AC-020</name>
+</rtept>
+<rtept lat="56.3685296600708" lon="-4.62990742686853">
+<ele>293.187296842341</ele>
+<name>AC-021</name>
+</rtept>
+<rtept lat="56.3682266953395" lon="-4.62994389451524">
+<ele>303.088820784636</ele>
+<name>AC-022</name>
+</rtept>
+<rtept lat="56.367869867123" lon="-4.63113517099632">
+<ele>318.424120147946</ele>
+<name>AC-023</name>
+</rtept>
+<rtept lat="56.36737838128" lon="-4.63182805629762">
+<ele>336.412070146204</ele>
+<name>AC-024</name>
+</rtept>
+<rtept lat="56.3669676827696" lon="-4.63182805629762">
+<ele>348.904473667685</ele>
+<name>AC-025</name>
+</rtept>
+<rtept lat="56.3665165818776" lon="-4.63248447169602">
+<ele>365.920515933075</ele>
+<name>AC-026</name>
+</rtept>
+<rtept lat="56.3659981467128" lon="-4.63254525110838">
+<ele>385.589841951797</ele>
+<name>AC-027</name>
+</rtept>
+<rtept lat="56.365530303314" lon="-4.63294639583594">
+<ele>402.257494473719</ele>
+<name>AC-028</name>
+</rtept>
+<rtept lat="56.364702128842" lon="-4.63418629584714">
+<ele>431.298699818576</ele>
+<name>AC-029</name>
+</rtept>
+<rtept lat="56.363853736335" lon="-4.63423491937726">
+<ele>462.645520457719</ele>
+<name>AC-030</name>
+</rtept>
+<rtept lat="56.363416066151" lon="-4.63479408997051">
+<ele>477.107097488665</ele>
+<name>AC-031</name>
+</rtept>
+<rtept lat="56.3622760347585" lon="-4.63479688590857">
+<ele>537.626502165059</ele>
+<name>AC-032</name>
+</rtept>
+<rtept lat="56.3615906608066" lon="-4.63455786364858">
+<ele>575.698217523827</ele>
+<name>AC-033</name>
+</rtept>
+<rtept lat="56.3612943747198" lon="-4.63480098129793">
+<ele>590.404854482056</ele>
+<name>AC-034</name>
+</rtept>
+<rtept lat="56.3611529646394" lon="-4.63515350188973">
+<ele>598.596606935155</ele>
+<name>AC-035</name>
+</rtept>
+<rtept lat="56.3609644170494" lon="-4.63498331953494">
+<ele>607.778141439381</ele>
+<name>AC-036</name>
+</rtept>
+<rtept lat="56.3603246950629" lon="-4.63512919012408">
+<ele>624.533569813385</ele>
+<name>AC-037</name>
+</rtept>
+<rtept lat="56.359353702961" lon="-4.63425069880972">
+<ele>646.575608597174</ele>
+<name>AC-038</name>
+</rtept>
+<rtept lat="56.3591449439363" lon="-4.6337158399821">
+<ele>660.243714361592</ele>
+<name>AC-039</name>
+</rtept>
+<rtept lat="56.3589833232609" lon="-4.63378877527666">
+<ele>664.954246823606</ele>
+<name>AC-040</name>
+</rtept>
+<rtept lat="56.3586062056878" lon="-4.63321744880119">
+<ele>672.077431230101</ele>
+<name>AC-041</name>
+</rtept>
+<rtept lat="56.3576162543112" lon="-4.63303511056418">
+<ele>692.094553941652</ele>
+<name>AC-042</name>
+</rtept>
+<rtept lat="56.3571111671755" lon="-4.63245162820525">
+<ele>699.933960425669</ele>
+<name>AC-043</name>
+</rtept>
+<rtept lat="56.3540198895827" lon="-4.63117525937639">
+<ele>691.285322691167</ele>
+<name>AC-044</name>
+</rtept>
+<rtept lat="56.3531645241016" lon="-4.63110232408067">
+<ele>701.67249424786</ele>
+<name>AC-045</name>
+</rtept>
+<rtept lat="56.3518443948388" lon="-4.63010554171882">
+<ele>701.410892981588</ele>
+<name>AC-046</name>
+</rtept>
+<rtept lat="56.3502314446931" lon="-4.63033980402204">
+<ele>727.414521938019</ele>
+<name>AC-047</name>
+</rtept>
+<rtept lat="56.3479816362266" lon="-4.62845564223963">
+<ele>773.088884956629</ele>
+<name>AC-048</name>
+</rtept>
+<rtept lat="56.3463712028807" lon="-4.62775090287276">
+<ele>812.311001514031</ele>
+<name>AC-049</name>
+</rtept>
+<rtept lat="56.3454440922054" lon="-4.62766608347704">
+<ele>848.674070771313</ele>
+<name>AC-050</name>
+</rtept>
+<rtept lat="56.3451429688785" lon="-4.62754016795491">
+<ele>837.989967372799</ele>
+<name>AC-051</name>
+</rtept>
+<rtept lat="56.3448859190969" lon="-4.62809056945458">
+<ele>860.196796005869</ele>
+<name>AC-052</name>
+</rtept>
+<rtept lat="56.3445946805021" lon="-4.62804949237498">
+<ele>874.447462669921</ele>
+<name>AC-053</name>
+</rtept>
+<rtept lat="56.34419612835" lon="-4.62755919890708">
+<ele>870.014732564449</ele>
+<name>AC-054</name>
+</rtept>
+<rtept lat="56.3435625242128" lon="-4.62768393259718">
+<ele>873.476044700241</ele>
+<name>AC-055</name>
+</rtept>
+<rtept lat="56.3416057600031" lon="-4.62601354711761">
+<ele>929.111615695476</ele>
+<name>AC-056</name>
+</rtept>
+<rtept lat="56.3410810841824" lon="-4.62540945695254">
+<ele>941.68360170536</ele>
+<name>AC-057</name>
+</rtept>
+<rtept lat="56.3399658188526" lon="-4.62455443548852">
+<ele>963.069323466468</ele>
+<name>AC-058</name>
+</rtept>
+<rtept lat="56.3392926696829" lon="-4.62433989858799">
+<ele>949.555457199955</ele>
+<name>AC-059</name>
+</rtept>
+<rtept lat="56.3387182953509" lon="-4.62442666713592">
+<ele>951.987117284489</ele>
+<name>AC-060</name>
+</rtept>
+<rtept lat="56.3373071218077" lon="-4.62512910520387">
+<ele>901.629830709016</ele>
+<name>AC-061</name>
+</rtept>
+<rtept lat="56.3361568507802" lon="-4.62427177579225">
+<ele>885.366171838403</ele>
+<name>AC-062</name>
+</rtept>
+<rtept lat="56.3353225816713" lon="-4.62394102921927">
+<ele>866.280964067364</ele>
+<name>AC-063</name>
+</rtept>
+<rtept lat="56.3339746905449" lon="-4.62220782089719">
+<ele>843.979807568407</ele>
+<name>AC-064</name>
+</rtept>
+<rtept lat="56.3337210131617" lon="-4.62149629495704">
+<ele>825.282763115597</ele>
+<name>AC-065</name>
+</rtept>
+<rtept lat="56.3334153276641" lon="-4.62103361694464">
+<ele>822.230293075514</ele>
+<name>AC-066</name>
+</rtept>
+<rtept lat="56.333043746918" lon="-4.62092399803954">
+<ele>812.721807568407</ele>
+<name>AC-067</name>
+</rtept>
+<rtept lat="56.332821953509" lon="-4.62036191837844">
+<ele>796.54788715539</ele>
+<name>AC-068</name>
+</rtept>
+<rtept lat="56.3325589343184" lon="-4.62009148504632">
+<ele>798.873099374056</ele>
+<name>AC-069</name>
+</rtept>
+<rtept lat="56.3325045960718" lon="-4.61989846056814">
+<ele>800.21209937408</ele>
+<name>AC-070</name>
+</rtept>
+<rtept lat="56.3316230818665" lon="-4.61903878708153">
+<ele>786.558941230118</ele>
+<name>AC-071</name>
+</rtept>
+<rtept lat="56.3311130214304" lon="-4.61774188634081">
+<ele>813.822651141167</ele>
+<name>AC-072</name>
+</rtept>
+<rtept lat="56.3302948924953" lon="-4.61728462557851">
+<ele>784.255190419674</ele>
+<name>AC-073</name>
+</rtept>
+<rtept lat="56.3301667931071" lon="-4.6168390364584">
+<ele>891.488235272217</ele>
+<name>AC-074</name>
+</rtept>
+<rtept lat="56.3294784884112" lon="-4.61610757704032">
+<ele>846.272235272217</ele>
+<name>AC-075</name>
+</rtept>
+<rtept lat="56.3294693249758" lon="-4.6156723724385">
+<ele>891.982940969827</ele>
+<name>AC-076</name>
+</rtept>
+<rtept lat="56.3302780469515" lon="-4.61547787831927">
+<ele>923.776594801358</ele>
+<name>AC-077</name>
+</rtept>
+<rtept lat="56.3304802247681" lon="-4.6142622900725">
+<ele>926.805700624176</ele>
+<name>AC-078</name>
+</rtept>
+<rtept lat="56.3310058819007" lon="-4.61376390123959">
+<ele>921.348694079966</ele>
+<name>AC-079</name>
+</rtept>
+<rtept lat="56.3310463167786" lon="-4.61339922476554">
+<ele>918.857485667175</ele>
+<name>AC-080</name>
+</rtept>
+<rtept lat="56.3316528348064" lon="-4.61290083358463">
+<ele>921.346330623003</ele>
+<name>AC-081</name>
+</rtept>
+<rtept lat="56.331639356733" lon="-4.6126698718175">
+<ele>921.766038732435</ele>
+<name>AC-082</name>
+</rtept>
+<rtept lat="56.3322748827521" lon="-4.61047445493256">
+<ele>923.747586297524</ele>
+<name>AC-083</name>
+</rtept>
+<rtept lat="56.3321135293462" lon="-4.610070279074">
+<ele>892.89567573514</ele>
+<name>AC-084</name>
+</rtept>
+<rtept lat="56.3325569996023" lon="-4.60745038388884">
+<ele>888.583027157307</ele>
+<name>AC-085</name>
+</rtept>
+<rtept lat="56.3329020196721" lon="-4.60604689067862">
+<ele>892.475953718805</ele>
+<name>AC-086</name>
+</rtept>
+<rtept lat="56.3331327661325" lon="-4.60392206405124">
+<ele>889.631505294228</ele>
+<name>AC-087</name>
+</rtept>
+<rtept lat="56.3333386802524" lon="-4.6037467920591">
+<ele>891.409777736098</ele>
+<name>AC-088</name>
+</rtept>
+<rtept lat="56.3333105197857" lon="-4.60316240522293">
+<ele>891.131816463709</ele>
+<name>AC-089</name>
+</rtept>
+<rtept lat="56.3331512815445" lon="-4.60265646263527">
+<ele>885.433106744289</ele>
+<name>AC-090</name>
+</rtept>
+<rtept lat="56.3327222911794" lon="-4.60189917362172">
+<ele>889.617533178139</ele>
+<name>AC-091</name>
+</rtept>
+<rtept lat="56.3328417927422" lon="-4.60160151770227">
+<ele>882.913083907032</ele>
+<name>AC-092</name>
+</rtept>
+<rtept lat="56.3326045720097" lon="-4.59941571708264">
+<ele>889.073124159694</ele>
+<name>AC-093</name>
+</rtept>
+<rtept lat="56.3340518768853" lon="-4.60001562642216">
+<ele>890.179062124902</ele>
+<name>AC-094</name>
+</rtept>
+<rtept lat="56.3348470248222" lon="-4.60008856171675">
+<ele>858.490814351866</ele>
+<name>AC-095</name>
+</rtept>
+<rtept lat="56.3354736975386" lon="-4.600830070547">
+<ele>827.874181807182</ele>
+<name>AC-096</name>
+</rtept>
+<rtept lat="56.3357499693389" lon="-4.60056264113319">
+<ele>811.748764600652</ele>
+<name>AC-097</name>
+</rtept>
+<rtept lat="56.3363968418264" lon="-4.60125552643339">
+<ele>779.864079732239</ele>
+<name>AC-098</name>
+</rtept>
+<rtept lat="56.3371282114226" lon="-4.60118259719488">
+<ele>762.942491167538</ele>
+<name>AC-099</name>
+</rtept>
+<rtept lat="56.3374179472819" lon="-4.60142571484423">
+<ele>752.616013666467</ele>
+<name>AC-100</name>
+</rtept>
+<rtept lat="56.3389128348514" lon="-4.60149171430876">
+<ele>723.815837926419</ele>
+<name>AC-101</name>
+</rtept>
+<rtept lat="56.340056636509" lon="-4.60213403143797">
+<ele>675.753740726091</ele>
+<name>AC-102</name>
+</rtept>
+<rtept lat="56.3405338416329" lon="-4.60201103454182">
+<ele>655.709893993622</ele>
+<name>AC-103</name>
+</rtept>
+<rtept lat="56.3405111177148" lon="-4.60228436098001">
+<ele>654.900842968096</ele>
+<name>AC-104</name>
+</rtept>
+<rtept lat="56.3416472970439" lon="-4.6022023630475">
+<ele>621.445136145931</ele>
+<name>AC-105</name>
+</rtept>
+<rtept lat="56.3421169079502" lon="-4.60263968534932">
+<ele>607.957620635071</ele>
+<name>AC-106</name>
+</rtept>
+<rtept lat="56.3421169079502" lon="-4.6022980273016">
+<ele>607.434862058738</ele>
+<name>AC-107</name>
+</rtept>
+<rtept lat="56.3426733485783" lon="-4.60210671431611">
+<ele>587.167711050544</ele>
+<name>AC-108</name>
+</rtept>
+<rtept lat="56.343142946855" lon="-4.60125940235832">
+<ele>567.725910025789</ele>
+<name>AC-109</name>
+</rtept>
+<rtept lat="56.3438700553623" lon="-4.60164205937096">
+<ele>562.953780969047</ele>
+<name>AC-110</name>
+</rtept>
+<rtept lat="56.3442790478074" lon="-4.60147806350858">
+<ele>553.396022900646</ele>
+<name>AC-111</name>
+</rtept>
+<rtept lat="56.3445378911577" lon="-4.60194573566258">
+<ele>543.481334125624</ele>
+<name>AC-112</name>
+</rtept>
+<rtept lat="56.3448937741827" lon="-4.60193571577753">
+<ele>530.618229803337</ele>
+<name>AC-113</name>
+</rtept>
+<rtept lat="56.3449241551533" lon="-4.60168607554604">
+<ele>530.597706194665</ele>
+<name>AC-114</name>
+</rtept>
+<rtept lat="56.3454379821525" lon="-4.60192039354219">
+<ele>507.487696403173</ele>
+<name>AC-115</name>
+</rtept>
+<rtept lat="56.3454602084145" lon="-4.60240259649729">
+<ele>517.51010425272</ele>
+<name>AC-116</name>
+</rtept>
+<rtept lat="56.3457208301176" lon="-4.60231838735565">
+<ele>507.557353250599</ele>
+<name>AC-117</name>
+</rtept>
+<rtept lat="56.3459936540708" lon="-4.60338576503601">
+<ele>497.540726464033</ele>
+<name>AC-118</name>
+</rtept>
+<rtept lat="56.3459835642823" lon="-4.6038657731623">
+<ele>489.601326261389</ele>
+<name>AC-119</name>
+</rtept>
+<rtept lat="56.3464143164894" lon="-4.60530810783251">
+<ele>431.771437461042</ele>
+<name>AC-120</name>
+</rtept>
+<rtept lat="56.3470487077879" lon="-4.6062982307977">
+<ele>424.433141878486</ele>
+<name>AC-121</name>
+</rtept>
+<rtept lat="56.3472705236986" lon="-4.60728935843338">
+<ele>412.590233834219</ele>
+<name>AC-122</name>
+</rtept>
+<rtept lat="56.3476975978763" lon="-4.60750822391887">
+<ele>389.353235279304</ele>
+<name>AC-123</name>
+</rtept>
+<rtept lat="56.3479323668136" lon="-4.60815054104938">
+<ele>392.671605874902</ele>
+<name>AC-124</name>
+</rtept>
+<rtept lat="56.3489320119188" lon="-4.60871086024738">
+<ele>379.083239082341</ele>
+<name>AC-125</name>
+</rtept>
+<rtept lat="56.3499694946618" lon="-4.60909351726002">
+<ele>370.62800394313</ele>
+<name>AC-126</name>
+</rtept>
+<rtept lat="56.351165972565" lon="-4.60910718358164">
+<ele>357.715915661492</ele>
+<name>AC-127</name>
+</rtept>
+<rtept lat="56.3512731836515" lon="-4.61014582821517">
+<ele>359.996675150598</ele>
+<name>AC-128</name>
+</rtept>
+<rtept lat="56.3518335448962" lon="-4.61102047281625">
+<ele>357.072281291151</ele>
+<name>AC-129</name>
+</rtept>
+<rtept lat="56.3526513546384" lon="-4.61148512776143">
+<ele>347.390346991876</ele>
+<name>AC-130</name>
+</rtept>
+<rtept lat="56.3536660201254" lon="-4.61126646661114">
+<ele>335.717795949942</ele>
+<name>AC-131</name>
+</rtept>
+<rtept lat="56.3544307874626" lon="-4.61179945316451">
+<ele>327.739407122206</ele>
+<name>AC-132</name>
+</rtept>
+<rtept lat="56.354972574509" lon="-4.61260882199414">
+<ele>325.233826221969</ele>
+<name>AC-133</name>
+</rtept>
+<rtept lat="56.3558660329401" lon="-4.61341513498698">
+<ele>319.579439335442</ele>
+<name>AC-134</name>
+</rtept>
+<rtept lat="56.3559871782342" lon="-4.61411211740406">
+<ele>319.899892407842</ele>
+<name>AC-135</name>
+</rtept>
+<rtept lat="56.3564263266992" lon="-4.61467243660206">
+<ele>319.346377246106</ele>
+<name>AC-136</name>
+</rtept>
+<rtept lat="56.3571834673476" lon="-4.61487743143067">
+<ele>317.019441817376</ele>
+<name>AC-137</name>
+</rtept>
+<rtept lat="56.3574408917434" lon="-4.61539675166239">
+<ele>317.885665094749</ele>
+<name>AC-138</name>
+</rtept>
+<rtept lat="56.3598494000638" lon="-4.61743386539115">
+<ele>306.962091543051</ele>
+<name>AC-139</name>
+</rtept>
+<rtept lat="56.3604550594068" lon="-4.61840417424642">
+<ele>309.874342821772</ele>
+<name>AC-140</name>
+</rtept>
+<rtept lat="56.361219690586" lon="-4.61877316493741">
+<ele>304.074403589558</ele>
+<name>AC-141</name>
+</rtept>
+<rtept lat="56.3615073696335" lon="-4.61847250585595">
+<ele>298.059506917426</ele>
+<name>AC-142</name>
+</rtept>
+<rtept lat="56.3627186260202" lon="-4.61956581160732">
+<ele>293.940885785724</ele>
+<name>AC-143</name>
+</rtept>
+<rtept lat="56.3630592849449" lon="-4.62034479195563">
+<ele>299.751185311006</ele>
+<name>AC-144</name>
+</rtept>
+<rtept lat="56.3638465739232" lon="-4.62041312356513">
+<ele>292.189433526525</ele>
+<name>AC-145</name>
+</rtept>
+<rtept lat="56.364641416654" lon="-4.62091875479638">
+<ele>291.995464034984</ele>
+<name>AC-146</name>
+</rtept>
+<rtept lat="56.3678963225402" lon="-4.625633631456">
+<ele>290.878206355063</ele>
+<name>AC-147</name>
+</rtept>
+<rtept lat="56.3682217969186" lon="-4.62578396099676">
+<ele>284.493554219645</ele>
+<name>AC-148</name>
+</rtept>
+<rtept lat="56.3684791467849" lon="-4.62695926468061">
+<ele>282.379560052861</ele>
+<name>AC-149</name>
+</rtept>
+<rtept lat="56.3689030133651" lon="-4.62708226157804">
+<ele>274.210720111897</ele>
+<name>AC-150</name>
+</rtept>
+<rtept lat="56.3691906344312" lon="-4.62831223054852">
+<ele>273.187989577093</ele>
+<name>AC-151</name>
+</rtept>
+<rtept lat="56.3696599062474" lon="-4.62883155078157">
+<ele>265.613861263153</ele>
+<name>AC-152</name>
+</rtept>
+<rtept lat="56.3709107547517" lon="-4.63066844090162">
+<ele>240.990768760606</ele>
+<name>AC-153</name>
+</rtept>
+<rtept lat="56.3711529493497" lon="-4.63150208653775">
+<ele>241.471108677052</ele>
+<name>AC-154</name>
+</rtept>
+<rtept lat="56.3720233234817" lon="-4.63217173631156">
+<ele>228.22443839747</ele>
+<name>AC-155</name>
+</rtept>
+<rtept lat="56.3726590624586" lon="-4.63312837884388">
+<ele>222.616665773954</ele>
+<name>AC-156</name>
+</rtept>
+<rtept lat="56.373016854875" lon="-4.63311319841143">
+<ele>217.877233642897</ele>
+<name>AC-157</name>
+</rtept>
+<rtept lat="56.3737495176136" lon="-4.63441740349084">
+<ele>221.02414590289</ele>
+<name>AC-158</name>
+</rtept>
+<rtept lat="56.3738937315863" lon="-4.63524369132186">
+<ele>216.044130435848</ele>
+<name>AC-159</name>
+</rtept>
+<rtept lat="56.3743989158316" lon="-4.63583252821451">
+<ele>210.86013043586</ele>
+<name>AC-160</name>
+</rtept>
+<rtept lat="56.3747872980834" lon="-4.63658824259671">
+<ele>202.968160395765</ele>
+<name>AC-161</name>
+</rtept>
+<rtept lat="56.3746736428696" lon="-4.63736758181721">
+<ele>204.318160395765</ele>
+<name>AC-162</name>
+</rtept>
+<rtept lat="56.3749774825384" lon="-4.63753436157567">
+<ele>201.312042504454</ele>
+<name>AC-163</name>
+</rtept>
+<rtept lat="56.3758486328939" lon="-4.63841095676782">
+<ele>193.582176836962</ele>
+<name>AC-164</name>
+</rtept>
+<rtept lat="56.3765284324367" lon="-4.63991580398726">
+<ele>193.056011570382</ele>
+<name>AC-165</name>
+</rtept>
+<rtept lat="56.3771491568538" lon="-4.64039611311757">
+<ele>188.228175862795</ele>
+<name>AC-166</name>
+</rtept>
+<rtept lat="56.3782737938941" lon="-4.64152364040887">
+<ele>178.138219341421</ele>
+<name>AC-167</name>
+</rtept>
+<rtept lat="56.3787223784716" lon="-4.64097153236184">
+<ele>180.283733283314</ele>
+<name>AC-168</name>
+</rtept>
+<rtept lat="56.3790287279201" lon="-4.64253814957704">
+<ele>178.22414807689</ele>
+<name>AC-169</name>
+</rtept>
+</rte>
+</gpx>

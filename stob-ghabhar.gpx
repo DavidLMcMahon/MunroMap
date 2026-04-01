@@ -1,0 +1,786 @@
+<?xml version="1.0"?>
+<gpx xmlns="http://www.topografix.com/GPX/1/1" version="1.1" creator="Walkhighlands">
+<metadata>
+	<desc>GPX file from Walkhighlands; file is copyright Walkhighlands and must not be publicly shared on other websites. Do not remove this notice.</desc>
+	<copyright author="Walkhighlands"><year>2019</year></copyright>
+</metadata>
+<rte>
+<name>Stob Ghabhar and Stob a&#039;Choire Odhair</name>
+<rtept lat="56.54014" lon="-4.8138">
+<ele>178.645935</ele>
+<name>StGh001</name>
+</rtept>
+<rtept lat="56.54074" lon="-4.81396">
+<ele>179.423767</ele>
+<name>StGh002</name>
+</rtept>
+<rtept lat="56.54033" lon="-4.81585">
+<ele>173.647339</ele>
+<name>StGh003</name>
+</rtept>
+<rtept lat="56.54027" lon="-4.81695">
+<ele>166.623413</ele>
+<name>StGh004</name>
+</rtept>
+<rtept lat="56.53943" lon="-4.81898">
+<ele>157.754395</ele>
+<name>StGh005</name>
+</rtept>
+<rtept lat="56.53935" lon="-4.81954">
+<ele>161.102173</ele>
+<name>StGh006</name>
+</rtept>
+<rtept lat="56.53942" lon="-4.8201">
+<ele>171.258591121775</ele>
+<name>StGh007</name>
+</rtept>
+<rtept lat="56.53915" lon="-4.82084">
+<ele>153.23761</ele>
+<name>StGh008</name>
+</rtept>
+<rtept lat="56.53917" lon="-4.82128">
+<ele>151.144958</ele>
+<name>StGh009</name>
+</rtept>
+<rtept lat="56.53963" lon="-4.82237">
+<ele>171.951111</ele>
+<name>StGh010</name>
+</rtept>
+<rtept lat="56.54017" lon="-4.82275">
+<ele>182.753235</ele>
+<name>StGh011</name>
+</rtept>
+<rtept lat="56.54145" lon="-4.82425">
+<ele>176.82202262407</ele>
+<name>StGh012</name>
+</rtept>
+<rtept lat="56.54177" lon="-4.82485">
+<ele>177.267968044192</ele>
+<name>StGh013</name>
+</rtept>
+<rtept lat="56.54179" lon="-4.82764">
+<ele>177.162781</ele>
+<name>StGh014</name>
+</rtept>
+<rtept lat="56.54122" lon="-4.82983">
+<ele>174.380005</ele>
+<name>StGh015</name>
+</rtept>
+<rtept lat="56.54125" lon="-4.83041">
+<ele>178.839905</ele>
+<name>StGh016</name>
+</rtept>
+<rtept lat="56.54148" lon="-4.83119">
+<ele>184.531006</ele>
+<name>StGh017</name>
+</rtept>
+<rtept lat="56.54143" lon="-4.83363">
+<ele>180.137774439004</ele>
+<name>StGh018</name>
+</rtept>
+<rtept lat="56.54156" lon="-4.8354">
+<ele>178.935791</ele>
+<name>StGh019</name>
+</rtept>
+<rtept lat="56.54178" lon="-4.83651">
+<ele>185.124878</ele>
+<name>StGh020</name>
+</rtept>
+<rtept lat="56.54186" lon="-4.8379">
+<ele>183.984009</ele>
+<name>StGh021</name>
+</rtept>
+<rtept lat="56.54202" lon="-4.83791">
+<ele>184.822266</ele>
+<name>StGh022</name>
+</rtept>
+<rtept lat="56.54309" lon="-4.83926">
+<ele>199.169067</ele>
+<name>StGh023</name>
+</rtept>
+<rtept lat="56.54333" lon="-4.83924">
+<ele>200.762207</ele>
+<name>StGh024</name>
+</rtept>
+<rtept lat="56.54416" lon="-4.83983">
+<ele>202.329651</ele>
+<name>StGh025</name>
+</rtept>
+<rtept lat="56.54481" lon="-4.83946">
+<ele>209.319092</ele>
+<name>StGh026</name>
+</rtept>
+<rtept lat="56.54587" lon="-4.83996">
+<ele>211.274475</ele>
+<name>StGh027</name>
+</rtept>
+<rtept lat="56.54615" lon="-4.84066">
+<ele>207.567017</ele>
+<name>StGh028</name>
+</rtept>
+<rtept lat="56.54627" lon="-4.84162">
+<ele>212.683472</ele>
+<name>StGh029</name>
+</rtept>
+<rtept lat="56.54668" lon="-4.8422">
+<ele>218.942017</ele>
+<name>StGh030</name>
+</rtept>
+<rtept lat="56.55191" lon="-4.84461">
+<ele>268.19812</ele>
+<name>StGh031</name>
+</rtept>
+<rtept lat="56.55302" lon="-4.84558">
+<ele>285.485229</ele>
+<name>StGh032</name>
+</rtept>
+<rtept lat="56.55466" lon="-4.8466">
+<ele>309.344971</ele>
+<name>StGh033</name>
+</rtept>
+<rtept lat="56.55683" lon="-4.84578">
+<ele>332.91333</ele>
+<name>StGh034</name>
+</rtept>
+<rtept lat="56.55945" lon="-4.84437">
+<ele>394.194397</ele>
+<name>StGh035</name>
+</rtept>
+<rtept lat="56.56086" lon="-4.84418">
+<ele>412.312561</ele>
+<name>StGh036</name>
+</rtept>
+<rtept lat="56.5618" lon="-4.84354">
+<ele>449.123901</ele>
+<name>StGh037</name>
+</rtept>
+<rtept lat="56.5619" lon="-4.84297">
+<ele>469.261475</ele>
+<name>StGh038</name>
+</rtept>
+<rtept lat="56.56218" lon="-4.84262">
+<ele>475.293457</ele>
+<name>StGh039</name>
+</rtept>
+<rtept lat="56.5631" lon="-4.84223">
+<ele>514.436646</ele>
+<name>StGh040</name>
+</rtept>
+<rtept lat="56.56343" lon="-4.84229">
+<ele>530.381836</ele>
+<name>StGh041</name>
+</rtept>
+<rtept lat="56.56379" lon="-4.84207">
+<ele>552.61145</ele>
+<name>StGh042</name>
+</rtept>
+<rtept lat="56.56403" lon="-4.84218">
+<ele>568.424072</ele>
+<name>StGh043</name>
+</rtept>
+<rtept lat="56.56473" lon="-4.84142">
+<ele>588.720581</ele>
+<name>StGh044</name>
+</rtept>
+<rtept lat="56.5647" lon="-4.84215">
+<ele>614.994873</ele>
+<name>StGh045</name>
+</rtept>
+<rtept lat="56.56506" lon="-4.84249">
+<ele>626.663818</ele>
+<name>StGh046</name>
+</rtept>
+<rtept lat="56.56509" lon="-4.84206">
+<ele>638.960693</ele>
+<name>StGh047</name>
+</rtept>
+<rtept lat="56.56521" lon="-4.84187">
+<ele>647.375488</ele>
+<name>StGh048</name>
+</rtept>
+<rtept lat="56.56533" lon="-4.84209">
+<ele>650.541748</ele>
+<name>StGh049</name>
+</rtept>
+<rtept lat="56.56567" lon="-4.84166">
+<ele>654.023804</ele>
+<name>StGh050</name>
+</rtept>
+<rtept lat="56.56578" lon="-4.84224">
+<ele>683.181763</ele>
+<name>StGh051</name>
+</rtept>
+<rtept lat="56.566" lon="-4.8418">
+<ele>689.02832</ele>
+<name>StGh052</name>
+</rtept>
+<rtept lat="56.56649" lon="-4.84176">
+<ele>709.771484</ele>
+<name>StGh053</name>
+</rtept>
+<rtept lat="56.56677" lon="-4.84143">
+<ele>728.940186</ele>
+<name>StGh054</name>
+</rtept>
+<rtept lat="56.56691" lon="-4.84194">
+<ele>728.448242</ele>
+<name>StGh055</name>
+</rtept>
+<rtept lat="56.56852" lon="-4.84172">
+<ele>776.971191</ele>
+<name>StGh056</name>
+</rtept>
+<rtept lat="56.56899" lon="-4.84198">
+<ele>787.868286</ele>
+<name>StGh057</name>
+</rtept>
+<rtept lat="56.56931" lon="-4.84186">
+<ele>793.394531</ele>
+<name>StGh058</name>
+</rtept>
+<rtept lat="56.56962" lon="-4.84204">
+<ele>810.948486</ele>
+<name>StGh059</name>
+</rtept>
+<rtept lat="56.57018" lon="-4.84191">
+<ele>827.411865</ele>
+<name>StGh060</name>
+</rtept>
+<rtept lat="56.57086" lon="-4.84135">
+<ele>849.02124</ele>
+<name>StGh061</name>
+</rtept>
+<rtept lat="56.57125" lon="-4.84145">
+<ele>870.196777</ele>
+<name>StGh062</name>
+</rtept>
+<rtept lat="56.5726" lon="-4.83997">
+<ele>915.056519</ele>
+<name>StGh063</name>
+</rtept>
+<rtept lat="56.57328" lon="-4.8389">
+<ele>934.841309</ele>
+<name>StGh064</name>
+</rtept>
+<rtept lat="56.57337" lon="-4.83837">
+<ele>941.648193</ele>
+<name>StGh065</name>
+</rtept>
+<rtept lat="56.57292" lon="-4.84008">
+<ele>920.622803</ele>
+<name>StGh066</name>
+</rtept>
+<rtept lat="56.57293" lon="-4.84091">
+<ele>914.134277</ele>
+<name>StGh067</name>
+</rtept>
+<rtept lat="56.5725" lon="-4.84178">
+<ele>895.04834</ele>
+<name>StGh068</name>
+</rtept>
+<rtept lat="56.57252" lon="-4.8428">
+<ele>887.49292</ele>
+<name>StGh069</name>
+</rtept>
+<rtept lat="56.57239" lon="-4.84378">
+<ele>871.208252</ele>
+<name>StGh070</name>
+</rtept>
+<rtept lat="56.57181" lon="-4.84625">
+<ele>848.076904</ele>
+<name>StGh071</name>
+</rtept>
+<rtept lat="56.5718" lon="-4.84772">
+<ele>832.637695</ele>
+<name>StGh072</name>
+</rtept>
+<rtept lat="56.57151" lon="-4.8482">
+<ele>810.553467</ele>
+<name>StGh073</name>
+</rtept>
+<rtept lat="56.57162" lon="-4.84903">
+<ele>802.258545</ele>
+<name>StGh074</name>
+</rtept>
+<rtept lat="56.57149" lon="-4.84971">
+<ele>780.458008</ele>
+<name>StGh075</name>
+</rtept>
+<rtept lat="56.57168" lon="-4.85069">
+<ele>761.17688</ele>
+<name>StGh076</name>
+</rtept>
+<rtept lat="56.57167" lon="-4.85214">
+<ele>731.36084</ele>
+<name>StGh077</name>
+</rtept>
+<rtept lat="56.57135" lon="-4.85611">
+<ele>695.317871</ele>
+<name>StGh078</name>
+</rtept>
+<rtept lat="56.57153" lon="-4.8564">
+<ele>701.734863</ele>
+<name>StGh079</name>
+</rtept>
+<rtept lat="56.57154" lon="-4.857">
+<ele>691.008545</ele>
+<name>StGh080</name>
+</rtept>
+<rtept lat="56.57116" lon="-4.85988">
+<ele>667.432617</ele>
+<name>StGh081</name>
+</rtept>
+<rtept lat="56.57083" lon="-4.86103">
+<ele>668.085449</ele>
+<name>StGh082</name>
+</rtept>
+<rtept lat="56.57088" lon="-4.86258">
+<ele>684.308594</ele>
+<name>StGh083</name>
+</rtept>
+<rtept lat="56.57135" lon="-4.86504">
+<ele>709.884399</ele>
+<name>StGh084</name>
+</rtept>
+<rtept lat="56.57137" lon="-4.86586">
+<ele>716.771606</ele>
+<name>StGh085</name>
+</rtept>
+<rtept lat="56.57117" lon="-4.86632">
+<ele>719.513428</ele>
+<name>StGh086</name>
+</rtept>
+<rtept lat="56.57126" lon="-4.86691">
+<ele>735.668213</ele>
+<name>StGh087</name>
+</rtept>
+<rtept lat="56.57094" lon="-4.86758">
+<ele>743.210449</ele>
+<name>StGh088</name>
+</rtept>
+<rtept lat="56.57096" lon="-4.86786">
+<ele>747.049805</ele>
+<name>StGh089</name>
+</rtept>
+<rtept lat="56.57018" lon="-4.87066">
+<ele>799.027588</ele>
+<name>StGh090</name>
+</rtept>
+<rtept lat="56.5699" lon="-4.87049">
+<ele>818.471313</ele>
+<name>StGh091</name>
+</rtept>
+<rtept lat="56.5695" lon="-4.87073">
+<ele>835.920776</ele>
+<name>StGh092</name>
+</rtept>
+<rtept lat="56.5692" lon="-4.87051">
+<ele>847.763062</ele>
+<name>StGh093</name>
+</rtept>
+<rtept lat="56.56896" lon="-4.87092">
+<ele>867.814087</ele>
+<name>StGh094</name>
+</rtept>
+<rtept lat="56.5688" lon="-4.87085">
+<ele>872.216553</ele>
+<name>StGh095</name>
+</rtept>
+<rtept lat="56.56832" lon="-4.87134">
+<ele>904.505859</ele>
+<name>StGh096</name>
+</rtept>
+<rtept lat="56.56769" lon="-4.87079">
+<ele>957.078369</ele>
+<name>StGh097</name>
+</rtept>
+<rtept lat="56.5673" lon="-4.87128">
+<ele>975.922241</ele>
+<name>StGh098</name>
+</rtept>
+<rtept lat="56.56697" lon="-4.8726">
+<ele>995.865967</ele>
+<name>StGh099</name>
+</rtept>
+<rtept lat="56.56685" lon="-4.8736">
+<ele>999.893066</ele>
+<name>StGh100</name>
+</rtept>
+<rtept lat="56.5665" lon="-4.87439">
+<ele>996.738403</ele>
+<name>StGh101</name>
+</rtept>
+<rtept lat="56.56636" lon="-4.87523">
+<ele>1013.545532</ele>
+<name>StGh102</name>
+</rtept>
+<rtept lat="56.56604" lon="-4.87609">
+<ele>1016.435913</ele>
+<name>StGh103</name>
+</rtept>
+<rtept lat="56.56596" lon="-4.87752">
+<ele>1020.267944</ele>
+<name>StGh104</name>
+</rtept>
+<rtept lat="56.56608" lon="-4.87956">
+<ele>1020.448486</ele>
+<name>StGh105</name>
+</rtept>
+<rtept lat="56.56622" lon="-4.88011">
+<ele>1021.713013</ele>
+<name>StGh106</name>
+</rtept>
+<rtept lat="56.56645" lon="-4.88048">
+<ele>1032.119873</ele>
+<name>StGh107</name>
+</rtept>
+<rtept lat="56.5667" lon="-4.88048">
+<ele>1043.569458</ele>
+<name>StGh108</name>
+</rtept>
+<rtept lat="56.56763" lon="-4.88137">
+<ele>1051.77411358969</ele>
+<name>StGh109</name>
+</rtept>
+<rtept lat="56.56803" lon="-4.88201">
+<ele>1086.290894</ele>
+<name>StGh110</name>
+</rtept>
+<rtept lat="56.56766" lon="-4.8814">
+<ele>1075.623901</ele>
+<name>StGh111</name>
+</rtept>
+<rtept lat="56.56667" lon="-4.88047">
+<ele>1034.759521</ele>
+<name>StGh112</name>
+</rtept>
+<rtept lat="56.56643" lon="-4.88041">
+<ele>1025.856567</ele>
+<name>StGh113</name>
+</rtept>
+<rtept lat="56.56608" lon="-4.87977">
+<ele>1016.315552</ele>
+<name>StGh114</name>
+</rtept>
+<rtept lat="56.56599" lon="-4.87803">
+<ele>1021.264893</ele>
+<name>StGh115</name>
+</rtept>
+<rtept lat="56.56582" lon="-4.87755">
+<ele>1016.713379</ele>
+<name>StGh116</name>
+</rtept>
+<rtept lat="56.56519" lon="-4.87734">
+<ele>989.934937</ele>
+<name>StGh117</name>
+</rtept>
+<rtept lat="56.5648" lon="-4.87747">
+<ele>975.165527</ele>
+<name>StGh118</name>
+</rtept>
+<rtept lat="56.56339" lon="-4.87551">
+<ele>925.216064</ele>
+<name>StGh119</name>
+</rtept>
+<rtept lat="56.56284" lon="-4.87444">
+<ele>930.458252</ele>
+<name>StGh120</name>
+</rtept>
+<rtept lat="56.56213" lon="-4.87404">
+<ele>914.779785</ele>
+<name>StGh121</name>
+</rtept>
+<rtept lat="56.56189" lon="-4.87411">
+<ele>915.377197</ele>
+<name>StGh122</name>
+</rtept>
+<rtept lat="56.56169" lon="-4.87384">
+<ele>905.356689</ele>
+<name>StGh123</name>
+</rtept>
+<rtept lat="56.56165" lon="-4.87358">
+<ele>901.835205</ele>
+<name>StGh124</name>
+</rtept>
+<rtept lat="56.5613" lon="-4.87316">
+<ele>885.05603</ele>
+<name>StGh125</name>
+</rtept>
+<rtept lat="56.56125" lon="-4.87286">
+<ele>874.476807</ele>
+<name>StGh126</name>
+</rtept>
+<rtept lat="56.56055" lon="-4.8717">
+<ele>843.867065</ele>
+<name>StGh127</name>
+</rtept>
+<rtept lat="56.56057" lon="-4.87156">
+<ele>835.015137</ele>
+<name>StGh128</name>
+</rtept>
+<rtept lat="56.5597" lon="-4.86961">
+<ele>785.946289</ele>
+<name>StGh129</name>
+</rtept>
+<rtept lat="56.55912" lon="-4.86731">
+<ele>730.380127</ele>
+<name>StGh130</name>
+</rtept>
+<rtept lat="56.55924" lon="-4.86708">
+<ele>723.077881</ele>
+<name>StGh131</name>
+</rtept>
+<rtept lat="56.55897" lon="-4.8662">
+<ele>704.100342</ele>
+<name>StGh132</name>
+</rtept>
+<rtept lat="56.55904" lon="-4.86565">
+<ele>685.674561</ele>
+<name>StGh133</name>
+</rtept>
+<rtept lat="56.55868" lon="-4.86466">
+<ele>668.43103</ele>
+<name>StGh134</name>
+</rtept>
+<rtept lat="56.55865" lon="-4.86407">
+<ele>652.279541</ele>
+<name>StGh135</name>
+</rtept>
+<rtept lat="56.55849" lon="-4.86394">
+<ele>645.517456</ele>
+<name>StGh136</name>
+</rtept>
+<rtept lat="56.55821" lon="-4.86321">
+<ele>637.304688</ele>
+<name>StGh137</name>
+</rtept>
+<rtept lat="56.55818" lon="-4.86276">
+<ele>633.523315</ele>
+<name>StGh138</name>
+</rtept>
+<rtept lat="56.55826" lon="-4.8611">
+<ele>590.173096</ele>
+<name>StGh139</name>
+</rtept>
+<rtept lat="56.55813" lon="-4.86041">
+<ele>576.698486</ele>
+<name>StGh140</name>
+</rtept>
+<rtept lat="56.55809" lon="-4.85754">
+<ele>551.356201</ele>
+<name>StGh141</name>
+</rtept>
+<rtept lat="56.55818" lon="-4.85729">
+<ele>551.526123</ele>
+<name>StGh142</name>
+</rtept>
+<rtept lat="56.55833" lon="-4.85556">
+<ele>522.13916</ele>
+<name>StGh143</name>
+</rtept>
+<rtept lat="56.55813" lon="-4.85428">
+<ele>500.817627</ele>
+<name>StGh144</name>
+</rtept>
+<rtept lat="56.55865" lon="-4.8541">
+<ele>500.978516</ele>
+<name>StGh145</name>
+</rtept>
+<rtept lat="56.55897" lon="-4.85467">
+<ele>508.675293</ele>
+<name>StGh146</name>
+</rtept>
+<rtept lat="56.55889" lon="-4.85367">
+<ele>493.971924</ele>
+<name>StGh147</name>
+</rtept>
+<rtept lat="56.55879" lon="-4.85314">
+<ele>487.676636</ele>
+<name>StGh148</name>
+</rtept>
+<rtept lat="56.55819" lon="-4.8524">
+<ele>441.719604</ele>
+<name>StGh149</name>
+</rtept>
+<rtept lat="56.55805" lon="-4.85187">
+<ele>408.223755</ele>
+<name>StGh150</name>
+</rtept>
+<rtept lat="56.55764" lon="-4.85132">
+<ele>381.042603</ele>
+<name>StGh151</name>
+</rtept>
+<rtept lat="56.55745" lon="-4.85081">
+<ele>369.299561</ele>
+<name>StGh152</name>
+</rtept>
+<rtept lat="56.55697" lon="-4.85028">
+<ele>353.777283</ele>
+<name>StGh153</name>
+</rtept>
+<rtept lat="56.55586" lon="-4.84832">
+<ele>328.374939</ele>
+<name>StGh154</name>
+</rtept>
+<rtept lat="56.5547" lon="-4.84674">
+<ele>309.051819</ele>
+<name>StGh155</name>
+</rtept>
+<rtept lat="56.55112" lon="-4.84424">
+<ele>251.150696</ele>
+<name>StGh156</name>
+</rtept>
+<rtept lat="56.5467" lon="-4.84222">
+<ele>222.171387</ele>
+<name>StGh157</name>
+</rtept>
+<rtept lat="56.54625" lon="-4.8416">
+<ele>209.367676</ele>
+<name>StGh158</name>
+</rtept>
+<rtept lat="56.54603" lon="-4.84031">
+<ele>200.601501</ele>
+<name>StGh159</name>
+</rtept>
+<rtept lat="56.54579" lon="-4.83991">
+<ele>201.645386</ele>
+<name>StGh160</name>
+</rtept>
+<rtept lat="56.54533" lon="-4.83958">
+<ele>195.086548</ele>
+<name>StGh161</name>
+</rtept>
+<rtept lat="56.54478" lon="-4.83944">
+<ele>198.33313</ele>
+<name>StGh162</name>
+</rtept>
+<rtept lat="56.54444" lon="-4.83979">
+<ele>199.109314</ele>
+<name>StGh163</name>
+</rtept>
+<rtept lat="56.54412" lon="-4.83985">
+<ele>199.518677</ele>
+<name>StGh164</name>
+</rtept>
+<rtept lat="56.54349" lon="-4.83953">
+<ele>193.913025</ele>
+<name>StGh165</name>
+</rtept>
+<rtept lat="56.54331" lon="-4.83921">
+<ele>192.605896</ele>
+<name>StGh166</name>
+</rtept>
+<rtept lat="56.54308" lon="-4.8393">
+<ele>195.651794</ele>
+<name>StGh167</name>
+</rtept>
+<rtept lat="56.54231" lon="-4.83845">
+<ele>185.325073</ele>
+<name>StGh168</name>
+</rtept>
+<rtept lat="56.542" lon="-4.83789">
+<ele>187.640015</ele>
+<name>StGh169</name>
+</rtept>
+<rtept lat="56.54184" lon="-4.83793">
+<ele>184.758606</ele>
+<name>StGh170</name>
+</rtept>
+<rtept lat="56.54176" lon="-4.83664">
+<ele>180.593689</ele>
+<name>StGh171</name>
+</rtept>
+<rtept lat="56.5415" lon="-4.83523">
+<ele>180.398071</ele>
+<name>StGh172</name>
+</rtept>
+<rtept lat="56.54141" lon="-4.83366">
+<ele>181.384094</ele>
+<name>StGh173</name>
+</rtept>
+<rtept lat="56.54146" lon="-4.8312">
+<ele>180.225293825199</ele>
+<name>StGh174</name>
+</rtept>
+<rtept lat="56.54122" lon="-4.83016">
+<ele>173.87085</ele>
+<name>StGh175</name>
+</rtept>
+<rtept lat="56.54132" lon="-4.8292">
+<ele>176.554749</ele>
+<name>StGh176</name>
+</rtept>
+<rtept lat="56.54176" lon="-4.82762">
+<ele>179.386169</ele>
+<name>StGh177</name>
+</rtept>
+<rtept lat="56.54175" lon="-4.82491">
+<ele>176.317993</ele>
+<name>StGh178</name>
+</rtept>
+<rtept lat="56.54145" lon="-4.82425">
+<ele>176.371094</ele>
+<name>StGh179</name>
+</rtept>
+<rtept lat="56.54035" lon="-4.82293">
+<ele>170.570923</ele>
+<name>StGh180</name>
+</rtept>
+<rtept lat="56.53951" lon="-4.82232">
+<ele>176.415527</ele>
+<name>StGh181</name>
+</rtept>
+<rtept lat="56.53917" lon="-4.82131">
+<ele>172.824995490084</ele>
+<name>StGh182</name>
+</rtept>
+<rtept lat="56.53917" lon="-4.82083">
+<ele>171.786741855522</ele>
+<name>StGh183</name>
+</rtept>
+<rtept lat="56.53941" lon="-4.82009">
+<ele>171.221257801158</ele>
+<name>StGh184</name>
+</rtept>
+<rtept lat="56.53939" lon="-4.81905">
+<ele>170.799476592264</ele>
+<name>StGh185</name>
+</rtept>
+<rtept lat="56.54025" lon="-4.81701">
+<ele>177.804199</ele>
+<name>StGh186</name>
+</rtept>
+<rtept lat="56.54036" lon="-4.81561">
+<ele>175.290466</ele>
+<name>StGh187</name>
+</rtept>
+<rtept lat="56.54078" lon="-4.81401">
+<ele>170.591797</ele>
+<name>StGh188</name>
+</rtept>
+<rtept lat="56.54003" lon="-4.81396">
+<ele>175.039307</ele>
+<name>StGh189</name>
+</rtept>
+<rtept lat="56.53851" lon="-4.81309">
+<ele>174.94104</ele>
+<name>StGh190</name>
+</rtept>
+<rtept lat="56.53734" lon="-4.81405">
+<ele>180.352844</ele>
+<name>StGh191</name>
+</rtept>
+<rtept lat="56.53667" lon="-4.814">
+<ele>174.387207</ele>
+<name>StGh192</name>
+</rtept>
+<rtept lat="56.53699" lon="-4.81419">
+<ele>168.450134</ele>
+<name>StGh193</name>
+</rtept>
+<rtept lat="56.53697" lon="-4.81401">
+<ele>180.525513</ele>
+<name>StGh194</name>
+</rtept>
+</rte>
+</gpx>

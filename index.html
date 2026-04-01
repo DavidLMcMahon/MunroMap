@@ -1,0 +1,138 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Munro GPX Map</title>
+  <meta charset="utf-8" />
+
+  <!-- Leaflet -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+  <!-- GPX plugin -->
+  <script src="https://cdn.jsdelivr.net/npm/leaflet-gpx@1.7.0/gpx.min.js"></script>
+
+  <style>
+    html, body {
+      height: 100%;
+      margin: 0;
+    }
+    #map {
+      height: 100%;
+    }
+
+    /* Triangle marker */
+    .triangle-marker {
+      width: 0;
+      height: 0;
+      border-left: 9px solid transparent;
+      border-right: 9px solid transparent;
+      border-bottom: 18px solid red;
+      position: relative;
+    }
+
+    .triangle-marker::after {
+      content: "";
+      position: absolute;
+      left: -9px;
+      top: 2px;
+      border-left: 9px solid transparent;
+      border-right: 9px solid transparent;
+      border-bottom: 18px solid white;
+      z-index: -1;
+    }
+  </style>
+</head>
+
+<body>
+<div id="map"></div>
+
+<script>
+  const apiKey = "PBXAl92I6zzLWG4psH2UuQpx4q0c9LSM";
+
+  // OS tiles
+  const outdoor = L.tileLayer(
+    `https://api.os.uk/maps/raster/v1/zxy/Outdoor_3857/{z}/{x}/{y}.png?key=${apiKey}`,
+    { maxZoom: 16 }
+  );
+
+  const map = L.map('map', {
+    center: [56.8, -4.6],
+    zoom: 7,
+    maxZoom: 16,
+    layers: [outdoor]
+  });
+
+  // Triangle icon
+  const triangleIcon = L.divIcon({
+    className: '',
+    html: '<div class="triangle-marker"></div>',
+    iconSize: [9, 9],
+    iconAnchor: [4.5, 9]
+  });
+
+  // Load Munros (FIXED positioning)
+  fetch("munros.geojson")
+    .then(res => res.json())
+    .then(data => {
+
+      data.features.forEach(feature => {
+        const coords = feature.geometry.coordinates;
+
+        // ✅ Correct mapping
+        const lat = coords[1];
+        const lng = coords[0];
+
+        L.marker([lat, lng], { icon: triangleIcon })
+          .addTo(map)
+          .bindPopup(`<b>${feature.properties.name}</b><br>${feature.properties.height} m`);
+      });
+
+    });
+
+  // GPX routes
+  const gpxFiles = [
+    "beinn-bhuidhe.gpx",
+    "beinn-chabhair.gpx",
+    "beinn-ime.gpx",
+    "ben-vane.gpx",
+    "beinn-dorain.gpx",
+    "beinn-heasgarnich.gpx",
+    "ben-challum.gpx",
+
+<!-- "sgiath-chuil.gpx", -->
+
+    
+    "meall-glas.gpx",
+    "ben-lui.gpx",
+    "ben-oss.gpx",
+    "ben-more.gpx",
+    "cruach-ardrain.gpx",
+    "an-caisteal.gpx",
+    "creise.gpx",
+    "stob-ghabhar.gpx",
+    "meall-ghaordaidh.gpx",
+    "beinn-mhanach.gpx",
+    "beinn-achaladair.gpx",
+    "ben-vorlich-lomond.gpx"
+  ];
+
+  gpxFiles.forEach(file => {
+    new L.GPX(file, {
+      async: true,
+      polyline_options: {
+        color: "blue",
+        weight: 3
+      },
+      markers: {
+        startIcon: null,
+        endIcon: null,
+        shadowUrl: null
+      }
+    }).addTo(map);
+  });
+
+</script>
+
+</body>
+</html>

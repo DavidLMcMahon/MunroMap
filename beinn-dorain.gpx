@@ -1,0 +1,790 @@
+<?xml version="1.0"?>
+<gpx xmlns="http://www.topografix.com/GPX/1/1" version="1.1" creator="Walkhighlands">
+<metadata>
+	<desc>GPX file from Walkhighlands; file is copyright Walkhighlands and must not be publicly shared on other websites. Do not remove this notice.</desc>
+	<copyright author="Walkhighlands"><year>2019</year></copyright>
+</metadata>
+<rte>
+<name>Beinn Dòrain &amp; Beinn an Dòthaidh, Bridge of Orchy</name>
+<rtept lat="56.51684" lon="-4.76952">
+<ele>164.99207</ele>
+<name>BDo001</name>
+</rtept>
+<rtept lat="56.51792" lon="-4.76852">
+<ele>174.13226</ele>
+<name>BDo002</name>
+</rtept>
+<rtept lat="56.51783" lon="-4.76663">
+<ele>167.50873</ele>
+<name>BDo003</name>
+</rtept>
+<rtept lat="56.51767" lon="-4.76564">
+<ele>177.23962</ele>
+<name>BDo004</name>
+</rtept>
+<rtept lat="56.51749" lon="-4.76514">
+<ele>185.54205</ele>
+<name>BDo005</name>
+</rtept>
+<rtept lat="56.51681" lon="-4.76467">
+<ele>181.36292</ele>
+<name>BDo006</name>
+</rtept>
+<rtept lat="56.51676" lon="-4.7642">
+<ele>180.98199</ele>
+<name>BDo007</name>
+</rtept>
+<rtept lat="56.51756" lon="-4.76315">
+<ele>203.91919</ele>
+<name>BDo008</name>
+</rtept>
+<rtept lat="56.51802" lon="-4.76172">
+<ele>208.27417</ele>
+<name>BDo009</name>
+</rtept>
+<rtept lat="56.51808" lon="-4.76076">
+<ele>214.24072</ele>
+<name>BDo010</name>
+</rtept>
+<rtept lat="56.51842" lon="-4.75939">
+<ele>233.18109</ele>
+<name>BDo011</name>
+</rtept>
+<rtept lat="56.51837" lon="-4.75867">
+<ele>235.75806</ele>
+<name>BDo012</name>
+</rtept>
+<rtept lat="56.51875" lon="-4.75556">
+<ele>272.68091</ele>
+<name>BDo013</name>
+</rtept>
+<rtept lat="56.51944" lon="-4.75305">
+<ele>314.64807</ele>
+<name>BDo014</name>
+</rtept>
+<rtept lat="56.51942" lon="-4.75075">
+<ele>339.67651</ele>
+<name>BDo015</name>
+</rtept>
+<rtept lat="56.51956" lon="-4.75005">
+<ele>342.5813</ele>
+<name>BDo016</name>
+</rtept>
+<rtept lat="56.51952" lon="-4.74873">
+<ele>361.79988</ele>
+<name>BDo017</name>
+</rtept>
+<rtept lat="56.51976" lon="-4.74818">
+<ele>381.28773</ele>
+<name>BDo018</name>
+</rtept>
+<rtept lat="56.51987" lon="-4.74732">
+<ele>385.52194</ele>
+<name>BDo019</name>
+</rtept>
+<rtept lat="56.52036" lon="-4.74582">
+<ele>389.52439</ele>
+<name>BDo020</name>
+</rtept>
+<rtept lat="56.52025" lon="-4.74377">
+<ele>422.958913384001</ele>
+<name>BDo021</name>
+</rtept>
+<rtept lat="56.52043" lon="-4.74241">
+<ele>439.769782054819</ele>
+<name>BDo022</name>
+</rtept>
+<rtept lat="56.52031" lon="-4.74107">
+<ele>462.573200411104</ele>
+<name>BDo023</name>
+</rtept>
+<rtept lat="56.52061" lon="-4.73963">
+<ele>478.916304724716</ele>
+<name>BDo024</name>
+</rtept>
+<rtept lat="56.52169" lon="-4.73653">
+<ele>507.56024</ele>
+<name>BDo025</name>
+</rtept>
+<rtept lat="56.52155" lon="-4.73495">
+<ele>534.37952</ele>
+<name>BDo026</name>
+</rtept>
+<rtept lat="56.52178" lon="-4.73355">
+<ele>537.68214</ele>
+<name>BDo027</name>
+</rtept>
+<rtept lat="56.52171" lon="-4.73312">
+<ele>544.13004</ele>
+<name>BDo028</name>
+</rtept>
+<rtept lat="56.5218" lon="-4.73256">
+<ele>556.26359</ele>
+<name>BDo029</name>
+</rtept>
+<rtept lat="56.52178" lon="-4.73157">
+<ele>563.10192</ele>
+<name>BDo030</name>
+</rtept>
+<rtept lat="56.52187" lon="-4.73132">
+<ele>571.99488</ele>
+<name>BDo031</name>
+</rtept>
+<rtept lat="56.52186" lon="-4.72947">
+<ele>596.39684</ele>
+<name>BDo032</name>
+</rtept>
+<rtept lat="56.52162" lon="-4.72834">
+<ele>637.50765</ele>
+<name>BDo033</name>
+</rtept>
+<rtept lat="56.52128" lon="-4.72793">
+<ele>658.86453</ele>
+<name>BDo034</name>
+</rtept>
+<rtept lat="56.52145" lon="-4.72742">
+<ele>673.03233</ele>
+<name>BDo035</name>
+</rtept>
+<rtept lat="56.52091" lon="-4.72575">
+<ele>710.42267</ele>
+<name>BDo036</name>
+</rtept>
+<rtept lat="56.5209" lon="-4.72517">
+<ele>721.3542</ele>
+<name>BDo037</name>
+</rtept>
+<rtept lat="56.52076" lon="-4.72476">
+<ele>735.9977</ele>
+<name>BDo038</name>
+</rtept>
+<rtept lat="56.52087" lon="-4.72451">
+<ele>735.9374</ele>
+<name>BDo039</name>
+</rtept>
+<rtept lat="56.52051" lon="-4.7242">
+<ele>752.67266</ele>
+<name>BDo040</name>
+</rtept>
+<rtept lat="56.51954" lon="-4.72463">
+<ele>781.69914</ele>
+<name>BDo041</name>
+</rtept>
+<rtept lat="56.51923" lon="-4.72448">
+<ele>789.34157</ele>
+<name>BDo042</name>
+</rtept>
+<rtept lat="56.51883" lon="-4.72496">
+<ele>805.79353</ele>
+<name>BDo043</name>
+</rtept>
+<rtept lat="56.51788" lon="-4.72511">
+<ele>829.41818</ele>
+<name>BDo044</name>
+</rtept>
+<rtept lat="56.5175" lon="-4.72539">
+<ele>837.10869</ele>
+<name>BDo045</name>
+</rtept>
+<rtept lat="56.51704" lon="-4.72531">
+<ele>836.86657</ele>
+<name>BDo046</name>
+</rtept>
+<rtept lat="56.5168" lon="-4.72573">
+<ele>837.76651</ele>
+<name>BDo047</name>
+</rtept>
+<rtept lat="56.51674" lon="-4.7269">
+<ele>849.23255</ele>
+<name>BDo048</name>
+</rtept>
+<rtept lat="56.51658" lon="-4.72743">
+<ele>860.21087</ele>
+<name>BDo049</name>
+</rtept>
+<rtept lat="56.51623" lon="-4.72777">
+<ele>865.25726</ele>
+<name>BDo050</name>
+</rtept>
+<rtept lat="56.51606" lon="-4.72857">
+<ele>867.17473</ele>
+<name>BDo051</name>
+</rtept>
+<rtept lat="56.51575" lon="-4.72881">
+<ele>864.09197</ele>
+<name>BDo052</name>
+</rtept>
+<rtept lat="56.51307" lon="-4.7271">
+<ele>909.83328</ele>
+<name>BDo053</name>
+</rtept>
+<rtept lat="56.51283" lon="-4.72699">
+<ele>916.09718</ele>
+<name>BDo054</name>
+</rtept>
+<rtept lat="56.51268" lon="-4.72712">
+<ele>922.64635</ele>
+<name>BDo055</name>
+</rtept>
+<rtept lat="56.51089" lon="-4.72645">
+<ele>990.44648</ele>
+<name>BDo056</name>
+</rtept>
+<rtept lat="56.51055" lon="-4.72604">
+<ele>999.47302</ele>
+<name>BDo057</name>
+</rtept>
+<rtept lat="56.51024" lon="-4.72595">
+<ele>1008.47083</ele>
+<name>BDo058</name>
+</rtept>
+<rtept lat="56.51002" lon="-4.72538">
+<ele>1004.52623</ele>
+<name>BDo059</name>
+</rtept>
+<rtept lat="56.50884" lon="-4.72498">
+<ele>1012.2479</ele>
+<name>BDo060</name>
+</rtept>
+<rtept lat="56.50807" lon="-4.72424">
+<ele>1020.33426</ele>
+<name>BDo061</name>
+</rtept>
+<rtept lat="56.50702" lon="-4.724">
+<ele>1050.9325</ele>
+<name>BDo062</name>
+</rtept>
+<rtept lat="56.50607" lon="-4.72314">
+<ele>1060.45974</ele>
+<name>BDo063</name>
+</rtept>
+<rtept lat="56.50567" lon="-4.72328">
+<ele>1049.01827</ele>
+<name>BDo064</name>
+</rtept>
+<rtept lat="56.50497" lon="-4.72307">
+<ele>1044.38261</ele>
+<name>BDo065</name>
+</rtept>
+<rtept lat="56.50468" lon="-4.72304">
+<ele>1038.13774</ele>
+<name>BDo066</name>
+</rtept>
+<rtept lat="56.50462" lon="-4.72281">
+<ele>1038.87866</ele>
+<name>BDo067</name>
+</rtept>
+<rtept lat="56.5043" lon="-4.72266">
+<ele>1049.25962</ele>
+<name>BDo068</name>
+</rtept>
+<rtept lat="56.50406" lon="-4.72275">
+<ele>1057.89622</ele>
+<name>BDo069</name>
+</rtept>
+<rtept lat="56.50282" lon="-4.72208">
+<ele>1069.83542</ele>
+<name>BDo070</name>
+</rtept>
+<rtept lat="56.50247" lon="-4.7223">
+<ele>1068.26121</ele>
+<name>BDo071</name>
+</rtept>
+<rtept lat="56.50228" lon="-4.72198">
+<ele>1061.0674</ele>
+<name>BDo072</name>
+</rtept>
+<rtept lat="56.50247" lon="-4.7223">
+<ele>1068.26121</ele>
+<name>BDo073</name>
+</rtept>
+<rtept lat="56.50282" lon="-4.72208">
+<ele>1069.83542</ele>
+<name>BDo074</name>
+</rtept>
+<rtept lat="56.50406" lon="-4.72275">
+<ele>1057.89622</ele>
+<name>BDo075</name>
+</rtept>
+<rtept lat="56.5043" lon="-4.72266">
+<ele>1049.25962</ele>
+<name>BDo076</name>
+</rtept>
+<rtept lat="56.50462" lon="-4.72281">
+<ele>1038.87866</ele>
+<name>BDo077</name>
+</rtept>
+<rtept lat="56.50468" lon="-4.72304">
+<ele>1038.13774</ele>
+<name>BDo078</name>
+</rtept>
+<rtept lat="56.50497" lon="-4.72307">
+<ele>1044.38261</ele>
+<name>BDo079</name>
+</rtept>
+<rtept lat="56.50567" lon="-4.72328">
+<ele>1049.01827</ele>
+<name>BDo080</name>
+</rtept>
+<rtept lat="56.50607" lon="-4.72314">
+<ele>1060.45974</ele>
+<name>BDo081</name>
+</rtept>
+<rtept lat="56.50702" lon="-4.724">
+<ele>1050.9325</ele>
+<name>BDo082</name>
+</rtept>
+<rtept lat="56.50807" lon="-4.72424">
+<ele>1020.33426</ele>
+<name>BDo083</name>
+</rtept>
+<rtept lat="56.50884" lon="-4.72498">
+<ele>1012.2479</ele>
+<name>BDo084</name>
+</rtept>
+<rtept lat="56.51002" lon="-4.72538">
+<ele>1004.52623</ele>
+<name>BDo085</name>
+</rtept>
+<rtept lat="56.51024" lon="-4.72595">
+<ele>1008.47083</ele>
+<name>BDo086</name>
+</rtept>
+<rtept lat="56.51055" lon="-4.72604">
+<ele>999.47302</ele>
+<name>BDo087</name>
+</rtept>
+<rtept lat="56.51089" lon="-4.72645">
+<ele>990.44648</ele>
+<name>BDo088</name>
+</rtept>
+<rtept lat="56.51268" lon="-4.72712">
+<ele>922.64635</ele>
+<name>BDo089</name>
+</rtept>
+<rtept lat="56.51283" lon="-4.72699">
+<ele>916.09718</ele>
+<name>BDo090</name>
+</rtept>
+<rtept lat="56.51307" lon="-4.7271">
+<ele>909.83328</ele>
+<name>BDo091</name>
+</rtept>
+<rtept lat="56.51575" lon="-4.72881">
+<ele>864.09197</ele>
+<name>BDo092</name>
+</rtept>
+<rtept lat="56.51606" lon="-4.72857">
+<ele>867.17473</ele>
+<name>BDo093</name>
+</rtept>
+<rtept lat="56.51623" lon="-4.72777">
+<ele>865.25726</ele>
+<name>BDo094</name>
+</rtept>
+<rtept lat="56.51658" lon="-4.72743">
+<ele>860.21087</ele>
+<name>BDo095</name>
+</rtept>
+<rtept lat="56.51674" lon="-4.7269">
+<ele>849.23255</ele>
+<name>BDo096</name>
+</rtept>
+<rtept lat="56.5168" lon="-4.72573">
+<ele>837.76651</ele>
+<name>BDo097</name>
+</rtept>
+<rtept lat="56.51704" lon="-4.72531">
+<ele>836.86657</ele>
+<name>BDo098</name>
+</rtept>
+<rtept lat="56.5175" lon="-4.72539">
+<ele>837.10869</ele>
+<name>BDo099</name>
+</rtept>
+<rtept lat="56.51788" lon="-4.72511">
+<ele>829.41818</ele>
+<name>BDo100</name>
+</rtept>
+<rtept lat="56.51883" lon="-4.72496">
+<ele>805.79353</ele>
+<name>BDo101</name>
+</rtept>
+<rtept lat="56.51923" lon="-4.72448">
+<ele>789.34157</ele>
+<name>BDo102</name>
+</rtept>
+<rtept lat="56.51954" lon="-4.72463">
+<ele>781.69914</ele>
+<name>BDo103</name>
+</rtept>
+<rtept lat="56.52051" lon="-4.7242">
+<ele>752.67266</ele>
+<name>BDo104</name>
+</rtept>
+<rtept lat="56.52087" lon="-4.72451">
+<ele>735.9374</ele>
+<name>BDo105</name>
+</rtept>
+<rtept lat="56.52089" lon="-4.72404">
+<ele>745.619132426584</ele>
+<name>BDo106</name>
+</rtept>
+<rtept lat="56.52137" lon="-4.72308">
+<ele>756.463438816528</ele>
+<name>BDo107</name>
+</rtept>
+<rtept lat="56.52193" lon="-4.72257">
+<ele>774.60484</ele>
+<name>BDo108</name>
+</rtept>
+<rtept lat="56.52229" lon="-4.72168">
+<ele>796.17762</ele>
+<name>BDo109</name>
+</rtept>
+<rtept lat="56.52239" lon="-4.72113">
+<ele>802.45582</ele>
+<name>BDo110</name>
+</rtept>
+<rtept lat="56.52285" lon="-4.72051">
+<ele>808.78436</ele>
+<name>BDo111</name>
+</rtept>
+<rtept lat="56.52317" lon="-4.72054">
+<ele>823.15789</ele>
+<name>BDo112</name>
+</rtept>
+<rtept lat="56.52353" lon="-4.72015">
+<ele>835.82437</ele>
+<name>BDo113</name>
+</rtept>
+<rtept lat="56.52371" lon="-4.71963">
+<ele>847.96583</ele>
+<name>BDo114</name>
+</rtept>
+<rtept lat="56.52409" lon="-4.71942">
+<ele>851.895882204632</ele>
+<name>BDo115</name>
+</rtept>
+<rtept lat="56.52445" lon="-4.71847">
+<ele>865.47157</ele>
+<name>BDo116</name>
+</rtept>
+<rtept lat="56.52486" lon="-4.71788">
+<ele>867.827388603359</ele>
+<name>BDo117</name>
+</rtept>
+<rtept lat="56.52528" lon="-4.71786">
+<ele>872.22682</ele>
+<name>BDo118</name>
+</rtept>
+<rtept lat="56.52572" lon="-4.71783">
+<ele>881.00539</ele>
+<name>BDo119</name>
+</rtept>
+<rtept lat="56.52636" lon="-4.71716">
+<ele>885.70644</ele>
+<name>BDo120</name>
+</rtept>
+<rtept lat="56.52669" lon="-4.71652">
+<ele>889.06336</ele>
+<name>BDo121</name>
+</rtept>
+<rtept lat="56.52724" lon="-4.71631">
+<ele>910.47142</ele>
+<name>BDo122</name>
+</rtept>
+<rtept lat="56.52735" lon="-4.71612">
+<ele>909.09876</ele>
+<name>BDo123</name>
+</rtept>
+<rtept lat="56.52737" lon="-4.71571">
+<ele>914.79804</ele>
+<name>BDo124</name>
+</rtept>
+<rtept lat="56.5281" lon="-4.71412">
+<ele>973.92317</ele>
+<name>BDo125</name>
+</rtept>
+<rtept lat="56.52813" lon="-4.71383">
+<ele>971.34097</ele>
+<name>BDo126</name>
+</rtept>
+<rtept lat="56.52964" lon="-4.7138">
+<ele>996.00283</ele>
+<name>BDo127</name>
+</rtept>
+<rtept lat="56.53015" lon="-4.71412">
+<ele>1002.18673</ele>
+<name>BDo128</name>
+</rtept>
+<rtept lat="56.53009" lon="-4.71513">
+<ele>992.46712</ele>
+<name>BDo129</name>
+</rtept>
+<rtept lat="56.53021" lon="-4.71712">
+<ele>973.4827</ele>
+<name>BDo130</name>
+</rtept>
+<rtept lat="56.53004" lon="-4.71928">
+<ele>981.53525</ele>
+<name>BDo131</name>
+</rtept>
+<rtept lat="56.53056" lon="-4.7213">
+<ele>991.62199</ele>
+<name>BDo132</name>
+</rtept>
+<rtept lat="56.53073" lon="-4.72178">
+<ele>998.182452550312</ele>
+<name>BDo133</name>
+</rtept>
+<rtept lat="56.53077" lon="-4.72211">
+<ele>998.00523</ele>
+<name>BDo134</name>
+</rtept>
+<rtept lat="56.53093" lon="-4.72223">
+<ele>1001.3589</ele>
+<name>BDo135</name>
+</rtept>
+<rtept lat="56.53025" lon="-4.72178">
+<ele>1003.87581</ele>
+<name>BDo136</name>
+</rtept>
+<rtept lat="56.52961" lon="-4.72184">
+<ele>997.59728</ele>
+<name>BDo137</name>
+</rtept>
+<rtept lat="56.52917" lon="-4.72144">
+<ele>985.10373</ele>
+<name>BDo138</name>
+</rtept>
+<rtept lat="56.52818" lon="-4.71945">
+<ele>955.38882</ele>
+<name>BDo139</name>
+</rtept>
+<rtept lat="56.52754" lon="-4.71874">
+<ele>926.08379</ele>
+<name>BDo140</name>
+</rtept>
+<rtept lat="56.52642" lon="-4.71864">
+<ele>904.12252</ele>
+<name>BDo141</name>
+</rtept>
+<rtept lat="56.52599" lon="-4.71818">
+<ele>894.5987</ele>
+<name>BDo142</name>
+</rtept>
+<rtept lat="56.52528" lon="-4.71786">
+<ele>872.22682</ele>
+<name>BDo143</name>
+</rtept>
+<rtept lat="56.52572" lon="-4.71783">
+<ele>881.00539</ele>
+<name>BDo144</name>
+</rtept>
+<rtept lat="56.52486" lon="-4.71791">
+<ele>868.11894</ele>
+<name>BDo145</name>
+</rtept>
+<rtept lat="56.52445" lon="-4.71844">
+<ele>858.630138897629</ele>
+<name>BDo146</name>
+</rtept>
+<rtept lat="56.52408" lon="-4.71941">
+<ele>851.618364731113</ele>
+<name>BDo147</name>
+</rtept>
+<rtept lat="56.5237" lon="-4.71963">
+<ele>841.008572187</ele>
+<name>BDo148</name>
+</rtept>
+<rtept lat="56.52354" lon="-4.72015">
+<ele>837.744970159126</ele>
+<name>BDo149</name>
+</rtept>
+<rtept lat="56.52316" lon="-4.72053">
+<ele>826.389154637638</ele>
+<name>BDo150</name>
+</rtept>
+<rtept lat="56.52286" lon="-4.72052">
+<ele>810.660989698559</ele>
+<name>BDo151</name>
+</rtept>
+<rtept lat="56.52243" lon="-4.72106">
+<ele>802.2559</ele>
+<name>BDo152</name>
+</rtept>
+<rtept lat="56.52229" lon="-4.72168">
+<ele>787.573542236475</ele>
+<name>BDo153</name>
+</rtept>
+<rtept lat="56.52193" lon="-4.72258">
+<ele>775.124586585263</ele>
+<name>BDo154</name>
+</rtept>
+<rtept lat="56.52136" lon="-4.72306">
+<ele>756.097683281856</ele>
+<name>BDo155</name>
+</rtept>
+<rtept lat="56.52051" lon="-4.7242">
+<ele>752.67266</ele>
+<name>BDo156</name>
+</rtept>
+<rtept lat="56.52087" lon="-4.72451">
+<ele>735.9374</ele>
+<name>BDo157</name>
+</rtept>
+<rtept lat="56.52076" lon="-4.72476">
+<ele>735.9977</ele>
+<name>BDo158</name>
+</rtept>
+<rtept lat="56.5209" lon="-4.72517">
+<ele>721.3542</ele>
+<name>BDo159</name>
+</rtept>
+<rtept lat="56.52091" lon="-4.72575">
+<ele>710.42267</ele>
+<name>BDo160</name>
+</rtept>
+<rtept lat="56.52145" lon="-4.72742">
+<ele>673.03233</ele>
+<name>BDo161</name>
+</rtept>
+<rtept lat="56.52128" lon="-4.72793">
+<ele>658.86453</ele>
+<name>BDo162</name>
+</rtept>
+<rtept lat="56.52162" lon="-4.72834">
+<ele>637.50765</ele>
+<name>BDo163</name>
+</rtept>
+<rtept lat="56.52186" lon="-4.72947">
+<ele>596.39684</ele>
+<name>BDo164</name>
+</rtept>
+<rtept lat="56.52187" lon="-4.73132">
+<ele>571.99488</ele>
+<name>BDo165</name>
+</rtept>
+<rtept lat="56.52178" lon="-4.73157">
+<ele>563.10192</ele>
+<name>BDo166</name>
+</rtept>
+<rtept lat="56.5218" lon="-4.73256">
+<ele>556.26359</ele>
+<name>BDo167</name>
+</rtept>
+<rtept lat="56.52171" lon="-4.73312">
+<ele>544.13004</ele>
+<name>BDo168</name>
+</rtept>
+<rtept lat="56.52178" lon="-4.73355">
+<ele>537.68214</ele>
+<name>BDo169</name>
+</rtept>
+<rtept lat="56.52155" lon="-4.73495">
+<ele>534.37952</ele>
+<name>BDo170</name>
+</rtept>
+<rtept lat="56.52169" lon="-4.73653">
+<ele>507.56024</ele>
+<name>BDo171</name>
+</rtept>
+<rtept lat="56.52061" lon="-4.73963">
+<ele>478.916304724716</ele>
+<name>BDo172</name>
+</rtept>
+<rtept lat="56.52031" lon="-4.74107">
+<ele>462.573200411104</ele>
+<name>BDo173</name>
+</rtept>
+<rtept lat="56.52043" lon="-4.74241">
+<ele>439.769782054819</ele>
+<name>BDo174</name>
+</rtept>
+<rtept lat="56.52025" lon="-4.74377">
+<ele>422.958913384001</ele>
+<name>BDo175</name>
+</rtept>
+<rtept lat="56.52036" lon="-4.74582">
+<ele>389.52439</ele>
+<name>BDo176</name>
+</rtept>
+<rtept lat="56.51987" lon="-4.74732">
+<ele>385.52194</ele>
+<name>BDo177</name>
+</rtept>
+<rtept lat="56.51976" lon="-4.74818">
+<ele>381.28773</ele>
+<name>BDo178</name>
+</rtept>
+<rtept lat="56.51952" lon="-4.74873">
+<ele>361.79988</ele>
+<name>BDo179</name>
+</rtept>
+<rtept lat="56.51956" lon="-4.75005">
+<ele>342.5813</ele>
+<name>BDo180</name>
+</rtept>
+<rtept lat="56.51942" lon="-4.75075">
+<ele>339.67651</ele>
+<name>BDo181</name>
+</rtept>
+<rtept lat="56.51944" lon="-4.75305">
+<ele>314.64807</ele>
+<name>BDo182</name>
+</rtept>
+<rtept lat="56.51875" lon="-4.75556">
+<ele>272.68091</ele>
+<name>BDo183</name>
+</rtept>
+<rtept lat="56.51837" lon="-4.75867">
+<ele>235.75806</ele>
+<name>BDo184</name>
+</rtept>
+<rtept lat="56.51842" lon="-4.75939">
+<ele>233.18109</ele>
+<name>BDo185</name>
+</rtept>
+<rtept lat="56.51808" lon="-4.76076">
+<ele>214.24072</ele>
+<name>BDo186</name>
+</rtept>
+<rtept lat="56.51802" lon="-4.76172">
+<ele>208.27417</ele>
+<name>BDo187</name>
+</rtept>
+<rtept lat="56.51756" lon="-4.76315">
+<ele>203.91919</ele>
+<name>BDo188</name>
+</rtept>
+<rtept lat="56.51676" lon="-4.7642">
+<ele>180.98199</ele>
+<name>BDo189</name>
+</rtept>
+<rtept lat="56.51681" lon="-4.76467">
+<ele>181.36292</ele>
+<name>BDo190</name>
+</rtept>
+<rtept lat="56.51749" lon="-4.76514">
+<ele>185.54205</ele>
+<name>BDo191</name>
+</rtept>
+<rtept lat="56.51767" lon="-4.76564">
+<ele>177.23962</ele>
+<name>BDo192</name>
+</rtept>
+<rtept lat="56.51783" lon="-4.76663">
+<ele>167.50873</ele>
+<name>BDo193</name>
+</rtept>
+<rtept lat="56.51792" lon="-4.76852">
+<ele>174.13226</ele>
+<name>BDo194</name>
+</rtept>
+<rtept lat="56.51684" lon="-4.76952">
+<ele>164.99207</ele>
+<name>BDo195</name>
+</rtept>
+</rte>
+</gpx>

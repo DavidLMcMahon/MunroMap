@@ -1,0 +1,570 @@
+<?xml version="1.0"?>
+<gpx xmlns="http://www.topografix.com/GPX/1/1" version="1.1" creator="Walkhighlands">
+<metadata>
+	<desc>GPX file from Walkhighlands; file is copyright Walkhighlands and must not be publicly shared on other websites. Do not remove this notice.</desc>
+	<copyright author="Walkhighlands"><year>2019</year></copyright>
+</metadata>
+<rte>
+<name>Ben Lui and Beinn a&#039;Chlèibh</name>
+<rtept lat="56.40989" lon="-4.85543">
+<ele>186.177055590479</ele>
+<name>BLu001</name>
+</rtept>
+<rtept lat="56.40974" lon="-4.85489">
+<ele>185.286145473081</ele>
+<name>BLu002</name>
+</rtept>
+<rtept lat="56.40906" lon="-4.85445">
+<ele>185.24585435977</ele>
+<name>BLu003</name>
+</rtept>
+<rtept lat="56.40848" lon="-4.85527">
+<ele>185.530188238117</ele>
+<name>BLu004</name>
+</rtept>
+<rtept lat="56.40838" lon="-4.85526">
+<ele>185.789578017926</ele>
+<name>BLu005</name>
+</rtept>
+<rtept lat="56.40788" lon="-4.85605">
+<ele>185.02254252548</ele>
+<name>BLu006</name>
+</rtept>
+<rtept lat="56.40759" lon="-4.85593">
+<ele>186.171220384898</ele>
+<name>BLu007</name>
+</rtept>
+<rtept lat="56.40761" lon="-4.85508">
+<ele>188.452330517718</ele>
+<name>BLu008</name>
+</rtept>
+<rtept lat="56.40723" lon="-4.85436">
+<ele>195.034096505557</ele>
+<name>BLu009</name>
+</rtept>
+<rtept lat="56.40724" lon="-4.85401">
+<ele>198.149262401293</ele>
+<name>BLu010</name>
+</rtept>
+<rtept lat="56.4069" lon="-4.85376">
+<ele>204.759546075421</ele>
+<name>BLu011</name>
+</rtept>
+<rtept lat="56.4068" lon="-4.85308">
+<ele>210.067364917468</ele>
+<name>BLu012</name>
+</rtept>
+<rtept lat="56.40674" lon="-4.85179">
+<ele>218.687620865452</ele>
+<name>BLu013</name>
+</rtept>
+<rtept lat="56.40682" lon="-4.85072">
+<ele>225.718235336142</ele>
+<name>BLu014</name>
+</rtept>
+<rtept lat="56.40671" lon="-4.84945">
+<ele>235.594208622021</ele>
+<name>BLu015</name>
+</rtept>
+<rtept lat="56.40644" lon="-4.84895">
+<ele>241.23066822401</ele>
+<name>BLu016</name>
+</rtept>
+<rtept lat="56.4063" lon="-4.84904">
+<ele>242.203779959882</ele>
+<name>BLu017</name>
+</rtept>
+<rtept lat="56.40598" lon="-4.84875">
+<ele>251.037408455004</ele>
+<name>BLu018</name>
+</rtept>
+<rtept lat="56.40578" lon="-4.84791">
+<ele>262.514490488388</ele>
+<name>BLu019</name>
+</rtept>
+<rtept lat="56.40554" lon="-4.84759">
+<ele>268.534566952473</ele>
+<name>BLu020</name>
+</rtept>
+<rtept lat="56.40468" lon="-4.84815">
+<ele>281.837086623231</ele>
+<name>BLu021</name>
+</rtept>
+<rtept lat="56.40439" lon="-4.84778">
+<ele>293.708289072114</ele>
+<name>BLu022</name>
+</rtept>
+<rtept lat="56.40427" lon="-4.8474">
+<ele>299.35023802192</ele>
+<name>BLu023</name>
+</rtept>
+<rtept lat="56.40514" lon="-4.84309">
+<ele>303.982140733793</ele>
+<name>BLu024</name>
+</rtept>
+<rtept lat="56.4048" lon="-4.84297">
+<ele>314.548228608965</ele>
+<name>BLu025</name>
+</rtept>
+<rtept lat="56.40424" lon="-4.84248">
+<ele>335.860092235704</ele>
+<name>BLu026</name>
+</rtept>
+<rtept lat="56.40356" lon="-4.84265">
+<ele>352.538472134049</ele>
+<name>BLu027</name>
+</rtept>
+<rtept lat="56.40323" lon="-4.84262">
+<ele>363.986460468888</ele>
+<name>BLu028</name>
+</rtept>
+<rtept lat="56.40292" lon="-4.84223">
+<ele>375.944816904063</ele>
+<name>BLu029</name>
+</rtept>
+<rtept lat="56.4028" lon="-4.842">
+<ele>381.131632288122</ele>
+<name>BLu030</name>
+</rtept>
+<rtept lat="56.40173" lon="-4.84162">
+<ele>410.078496511585</ele>
+<name>BLu031</name>
+</rtept>
+<rtept lat="56.40136" lon="-4.84119">
+<ele>421.481877490964</ele>
+<name>BLu032</name>
+</rtept>
+<rtept lat="56.40104" lon="-4.84072">
+<ele>431.909561941316</ele>
+<name>BLu033</name>
+</rtept>
+<rtept lat="56.40044" lon="-4.83988">
+<ele>446.011265530239</ele>
+<name>BLu034</name>
+</rtept>
+<rtept lat="56.39997" lon="-4.83935">
+<ele>456.243601019927</ele>
+<name>BLu035</name>
+</rtept>
+<rtept lat="56.3996" lon="-4.83825">
+<ele>465.764458006943</ele>
+<name>BLu036</name>
+</rtept>
+<rtept lat="56.39993" lon="-4.83492">
+<ele>505.986337829168</ele>
+<name>BLu037</name>
+</rtept>
+<rtept lat="56.39982" lon="-4.83238">
+<ele>558.81327749528</ele>
+<name>BLu038</name>
+</rtept>
+<rtept lat="56.40002" lon="-4.82991">
+<ele>611.101741752218</ele>
+<name>BLu039</name>
+</rtept>
+<rtept lat="56.40041" lon="-4.8278">
+<ele>668.286053735227</ele>
+<name>BLu040</name>
+</rtept>
+<rtept lat="56.40021" lon="-4.82637">
+<ele>709.736527081633</ele>
+<name>BLu041</name>
+</rtept>
+<rtept lat="56.40005" lon="-4.8225">
+<ele>825.491960347745</ele>
+<name>BLu042</name>
+</rtept>
+<rtept lat="56.40023" lon="-4.81941">
+<ele>902.339870132334</ele>
+<name>BLu043</name>
+</rtept>
+<rtept lat="56.40029" lon="-4.81857">
+<ele>928.54144320078</ele>
+<name>BLu044</name>
+</rtept>
+<rtept lat="56.40012" lon="-4.81756">
+<ele>954.21181737409</ele>
+<name>BLu045</name>
+</rtept>
+<rtept lat="56.40016" lon="-4.8169">
+<ele>976.938256842208</ele>
+<name>BLu046</name>
+</rtept>
+<rtept lat="56.40042" lon="-4.81634">
+<ele>990.121312455452</ele>
+<name>BLu047</name>
+</rtept>
+<rtept lat="56.39972" lon="-4.81569">
+<ele>1013.88974278735</ele>
+<name>BLu048</name>
+</rtept>
+<rtept lat="56.39907" lon="-4.81448">
+<ele>1049.30756245909</ele>
+<name>BLu049</name>
+</rtept>
+<rtept lat="56.39862" lon="-4.8137">
+<ele>1076.46480651116</ele>
+<name>BLu050</name>
+</rtept>
+<rtept lat="56.39835" lon="-4.81293">
+<ele>1105.18021586731</ele>
+<name>BLu051</name>
+</rtept>
+<rtept lat="56.39812" lon="-4.81212">
+<ele>1109.33204208238</ele>
+<name>BLu052</name>
+</rtept>
+<rtept lat="56.3976" lon="-4.81176">
+<ele>1109.26597080201</ele>
+<name>BLu053</name>
+</rtept>
+<rtept lat="56.39718" lon="-4.81116">
+<ele>1117.2868722428</ele>
+<name>BLu054</name>
+</rtept>
+<rtept lat="56.39706" lon="-4.8109">
+<ele>1116.27985307679</ele>
+<name>BLu055</name>
+</rtept>
+<rtept lat="56.39702" lon="-4.8106">
+<ele>1113.14345518601</ele>
+<name>BLu056</name>
+</rtept>
+<rtept lat="56.39704" lon="-4.81087">
+<ele>1115.62418094644</ele>
+<name>BLu057</name>
+</rtept>
+<rtept lat="56.39716" lon="-4.81108">
+<ele>1116.9741846403</ele>
+<name>BLu058</name>
+</rtept>
+<rtept lat="56.39685" lon="-4.812">
+<ele>1087.57626291112</ele>
+<name>BLu059</name>
+</rtept>
+<rtept lat="56.3966" lon="-4.81208">
+<ele>1073.21863771921</ele>
+<name>BLu060</name>
+</rtept>
+<rtept lat="56.39606" lon="-4.81309">
+<ele>1028.56111463511</ele>
+<name>BLu061</name>
+</rtept>
+<rtept lat="56.39585" lon="-4.81355">
+<ele>1010.76809785383</ele>
+<name>BLu062</name>
+</rtept>
+<rtept lat="56.39557" lon="-4.81467">
+<ele>978.982194934146</ele>
+<name>BLu063</name>
+</rtept>
+<rtept lat="56.39526" lon="-4.81599">
+<ele>951.67041086376</ele>
+<name>BLu064</name>
+</rtept>
+<rtept lat="56.39491" lon="-4.81807">
+<ele>909.33123608776</ele>
+<name>BLu065</name>
+</rtept>
+<rtept lat="56.39487" lon="-4.81924">
+<ele>886.111856973128</ele>
+<name>BLu066</name>
+</rtept>
+<rtept lat="56.39405" lon="-4.82266">
+<ele>806.336612055333</ele>
+<name>BLu067</name>
+</rtept>
+<rtept lat="56.39375" lon="-4.8238">
+<ele>783.901499078408</ele>
+<name>BLu068</name>
+</rtept>
+<rtept lat="56.393" lon="-4.82573">
+<ele>773.24593655339</ele>
+<name>BLu069</name>
+</rtept>
+<rtept lat="56.39279" lon="-4.82632">
+<ele>776.676379196245</ele>
+<name>BLu070</name>
+</rtept>
+<rtept lat="56.39277" lon="-4.82736">
+<ele>791.734683040201</ele>
+<name>BLu071</name>
+</rtept>
+<rtept lat="56.39263" lon="-4.82762">
+<ele>804.329918469027</ele>
+<name>BLu072</name>
+</rtept>
+<rtept lat="56.39209" lon="-4.82927">
+<ele>839.321370536988</ele>
+<name>BLu073</name>
+</rtept>
+<rtept lat="56.39187" lon="-4.82953">
+<ele>847.916552215868</ele>
+<name>BLu074</name>
+</rtept>
+<rtept lat="56.39163" lon="-4.8303">
+<ele>873.539448269593</ele>
+<name>BLu075</name>
+</rtept>
+<rtept lat="56.39134" lon="-4.83061">
+<ele>879.079826181541</ele>
+<name>BLu076</name>
+</rtept>
+<rtept lat="56.39085" lon="-4.83159">
+<ele>895.418734223089</ele>
+<name>BLu077</name>
+</rtept>
+<rtept lat="56.39049" lon="-4.83382">
+<ele>907.470861802319</ele>
+<name>BLu078</name>
+</rtept>
+<rtept lat="56.39029" lon="-4.83562">
+<ele>915.93356990837</ele>
+<name>BLu079</name>
+</rtept>
+<rtept lat="56.39031" lon="-4.8359">
+<ele>914.644650155388</ele>
+<name>BLu080</name>
+</rtept>
+<rtept lat="56.39032" lon="-4.83555">
+<ele>915.294680247271</ele>
+<name>BLu081</name>
+</rtept>
+<rtept lat="56.39047" lon="-4.83392">
+<ele>907.825447662251</ele>
+<name>BLu082</name>
+</rtept>
+<rtept lat="56.39088" lon="-4.83154">
+<ele>894.40356839597</ele>
+<name>BLu083</name>
+</rtept>
+<rtept lat="56.39139" lon="-4.83056">
+<ele>877.861361944774</ele>
+<name>BLu084</name>
+</rtept>
+<rtept lat="56.39166" lon="-4.83021">
+<ele>873.168967363283</ele>
+<name>BLu085</name>
+</rtept>
+<rtept lat="56.39184" lon="-4.82948">
+<ele>847.041207734538</ele>
+<name>BLu086</name>
+</rtept>
+<rtept lat="56.39215" lon="-4.82922">
+<ele>837.961093937871</ele>
+<name>BLu087</name>
+</rtept>
+<rtept lat="56.3926" lon="-4.82764">
+<ele>804.930875805006</ele>
+<name>BLu088</name>
+</rtept>
+<rtept lat="56.39274" lon="-4.82738">
+<ele>794.09683279704</ele>
+<name>BLu089</name>
+</rtept>
+<rtept lat="56.39279" lon="-4.82689">
+<ele>782.914609353676</ele>
+<name>BLu090</name>
+</rtept>
+<rtept lat="56.39311" lon="-4.82639">
+<ele>773.671003476907</ele>
+<name>BLu091</name>
+</rtept>
+<rtept lat="56.39333" lon="-4.82641">
+<ele>764.545945782682</ele>
+<name>BLu092</name>
+</rtept>
+<rtept lat="56.39385" lon="-4.82605">
+<ele>744.249843039797</ele>
+<name>BLu093</name>
+</rtept>
+<rtept lat="56.39468" lon="-4.82598">
+<ele>703.456615387591</ele>
+<name>BLu094</name>
+</rtept>
+<rtept lat="56.39484" lon="-4.8258">
+<ele>699.454635219461</ele>
+<name>BLu095</name>
+</rtept>
+<rtept lat="56.39525" lon="-4.82615">
+<ele>677.797640851688</ele>
+<name>BLu096</name>
+</rtept>
+<rtept lat="56.3953" lon="-4.8264">
+<ele>672.434216114297</ele>
+<name>BLu097</name>
+</rtept>
+<rtept lat="56.39638" lon="-4.8275">
+<ele>637.77351760872</ele>
+<name>BLu098</name>
+</rtept>
+<rtept lat="56.39692" lon="-4.82928">
+<ele>609.906111710646</ele>
+<name>BLu099</name>
+</rtept>
+<rtept lat="56.39713" lon="-4.83235">
+<ele>554.833575788117</ele>
+<name>BLu100</name>
+</rtept>
+<rtept lat="56.39787" lon="-4.83529">
+<ele>509.090947860905</ele>
+<name>BLu101</name>
+</rtept>
+<rtept lat="56.39844" lon="-4.83658">
+<ele>490.368793134956</ele>
+<name>BLu102</name>
+</rtept>
+<rtept lat="56.39907" lon="-4.83737">
+<ele>477.364383144299</ele>
+<name>BLu103</name>
+</rtept>
+<rtept lat="56.39937" lon="-4.83811">
+<ele>469.574997229365</ele>
+<name>BLu104</name>
+</rtept>
+<rtept lat="56.3996" lon="-4.83825">
+<ele>465.764458006943</ele>
+<name>BLu105</name>
+</rtept>
+<rtept lat="56.39997" lon="-4.83935">
+<ele>456.243601019927</ele>
+<name>BLu106</name>
+</rtept>
+<rtept lat="56.40044" lon="-4.83988">
+<ele>446.011265530239</ele>
+<name>BLu107</name>
+</rtept>
+<rtept lat="56.40104" lon="-4.84072">
+<ele>431.909561941316</ele>
+<name>BLu108</name>
+</rtept>
+<rtept lat="56.40136" lon="-4.84119">
+<ele>421.481877490964</ele>
+<name>BLu109</name>
+</rtept>
+<rtept lat="56.40173" lon="-4.84162">
+<ele>410.078496511585</ele>
+<name>BLu110</name>
+</rtept>
+<rtept lat="56.4028" lon="-4.842">
+<ele>381.131632288122</ele>
+<name>BLu111</name>
+</rtept>
+<rtept lat="56.40292" lon="-4.84223">
+<ele>375.944816904063</ele>
+<name>BLu112</name>
+</rtept>
+<rtept lat="56.40323" lon="-4.84262">
+<ele>363.986460468888</ele>
+<name>BLu113</name>
+</rtept>
+<rtept lat="56.40356" lon="-4.84265">
+<ele>352.538472134049</ele>
+<name>BLu114</name>
+</rtept>
+<rtept lat="56.40424" lon="-4.84248">
+<ele>335.860092235704</ele>
+<name>BLu115</name>
+</rtept>
+<rtept lat="56.4048" lon="-4.84297">
+<ele>314.548228608965</ele>
+<name>BLu116</name>
+</rtept>
+<rtept lat="56.40514" lon="-4.84309">
+<ele>303.982140733793</ele>
+<name>BLu117</name>
+</rtept>
+<rtept lat="56.40427" lon="-4.8474">
+<ele>299.35023802192</ele>
+<name>BLu118</name>
+</rtept>
+<rtept lat="56.40439" lon="-4.84778">
+<ele>293.708289072114</ele>
+<name>BLu119</name>
+</rtept>
+<rtept lat="56.40468" lon="-4.84815">
+<ele>281.837086623231</ele>
+<name>BLu120</name>
+</rtept>
+<rtept lat="56.40554" lon="-4.84759">
+<ele>268.534566952473</ele>
+<name>BLu121</name>
+</rtept>
+<rtept lat="56.40578" lon="-4.84791">
+<ele>262.514490488388</ele>
+<name>BLu122</name>
+</rtept>
+<rtept lat="56.40598" lon="-4.84875">
+<ele>251.037408455004</ele>
+<name>BLu123</name>
+</rtept>
+<rtept lat="56.4063" lon="-4.84904">
+<ele>242.203779959882</ele>
+<name>BLu124</name>
+</rtept>
+<rtept lat="56.40644" lon="-4.84895">
+<ele>241.23066822401</ele>
+<name>BLu125</name>
+</rtept>
+<rtept lat="56.40671" lon="-4.84945">
+<ele>235.594208622021</ele>
+<name>BLu126</name>
+</rtept>
+<rtept lat="56.40682" lon="-4.85072">
+<ele>225.718235336142</ele>
+<name>BLu127</name>
+</rtept>
+<rtept lat="56.40674" lon="-4.85179">
+<ele>218.687620865452</ele>
+<name>BLu128</name>
+</rtept>
+<rtept lat="56.4068" lon="-4.85308">
+<ele>210.067364917468</ele>
+<name>BLu129</name>
+</rtept>
+<rtept lat="56.4069" lon="-4.85376">
+<ele>204.759546075421</ele>
+<name>BLu130</name>
+</rtept>
+<rtept lat="56.40724" lon="-4.85401">
+<ele>198.149262401293</ele>
+<name>BLu131</name>
+</rtept>
+<rtept lat="56.40723" lon="-4.85436">
+<ele>195.034096505557</ele>
+<name>BLu132</name>
+</rtept>
+<rtept lat="56.40761" lon="-4.85508">
+<ele>188.452330517718</ele>
+<name>BLu133</name>
+</rtept>
+<rtept lat="56.40759" lon="-4.85593">
+<ele>186.171220384898</ele>
+<name>BLu134</name>
+</rtept>
+<rtept lat="56.40788" lon="-4.85605">
+<ele>185.02254252548</ele>
+<name>BLu135</name>
+</rtept>
+<rtept lat="56.40838" lon="-4.85526">
+<ele>185.789578017926</ele>
+<name>BLu136</name>
+</rtept>
+<rtept lat="56.40848" lon="-4.85527">
+<ele>185.530188238117</ele>
+<name>BLu137</name>
+</rtept>
+<rtept lat="56.40906" lon="-4.85445">
+<ele>185.24585435977</ele>
+<name>BLu138</name>
+</rtept>
+<rtept lat="56.40974" lon="-4.85489">
+<ele>185.286145473081</ele>
+<name>BLu139</name>
+</rtept>
+<rtept lat="56.40989" lon="-4.85543">
+<ele>186.177055590479</ele>
+<name>BLu140</name>
+</rtept>
+</rte>
+</gpx>
