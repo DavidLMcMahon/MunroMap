@@ -1,0 +1,766 @@
+<?xml version="1.0"?>
+<gpx xmlns="http://www.topografix.com/GPX/1/1" version="1.1" creator="Walkhighlands">
+<metadata>
+	<desc>GPX file from Walkhighlands; file is copyright Walkhighlands and must not be publicly shared on other websites. Do not remove this notice.</desc>
+	<copyright author="Walkhighlands"><year>2019</year></copyright>
+</metadata>
+<rte>
+<name>Aonach Beag and Aonach Mòr from Glen Nevis</name>
+<rtept lat="56.7774016313016" lon="-5.00094768960253">
+<ele>139.803482894797</ele>
+<name>AB-AM001</name>
+</rtept>
+<rtept lat="56.7776173529317" lon="-5.00010653815423">
+<ele>144.383744939673</ele>
+<name>AB-AM002</name>
+</rtept>
+<rtept lat="56.7775683252715" lon="-4.99868095838494">
+<ele>140.765261307292</ele>
+<name>AB-AM003</name>
+</rtept>
+<rtept lat="56.7779311275079" lon="-4.99773242590106">
+<ele>151.970084327064</ele>
+<name>AB-AM004</name>
+</rtept>
+<rtept lat="56.7778821003836" lon="-4.99719552072142">
+<ele>149.305857170753</ele>
+<name>AB-AM005</name>
+</rtept>
+<rtept lat="56.7779703491614" lon="-4.99681968709601">
+<ele>150.562106470113</ele>
+<name>AB-AM006</name>
+</rtept>
+<rtept lat="56.7779409329254" lon="-4.99647964714859">
+<ele>148.093164342643</ele>
+<name>AB-AM007</name>
+</rtept>
+<rtept lat="56.7788626306996" lon="-4.9944394074673">
+<ele>177.04984472608</ele>
+<name>AB-AM008</name>
+</rtept>
+<rtept lat="56.7787939944113" lon="-4.99411726435969">
+<ele>169.530221245699</ele>
+<name>AB-AM009</name>
+</rtept>
+<rtept lat="56.7793626912949" lon="-4.99277500141062">
+<ele>192.885006868746</ele>
+<name>AB-AM010</name>
+</rtept>
+<rtept lat="56.7793921064164" lon="-4.99182646892672">
+<ele>204.425144633278</ele>
+<name>AB-AM011</name>
+</rtept>
+<rtept lat="56.778950877171" lon="-4.99128956374796">
+<ele>204.54560695446</ele>
+<name>AB-AM012</name>
+</rtept>
+<rtept lat="56.7787351632075" lon="-4.99125377006914">
+<ele>194.98803824948</ele>
+<name>AB-AM013</name>
+</rtept>
+<rtept lat="56.7776467692955" lon="-4.99017995970985">
+<ele>210.704667346995</ele>
+<name>AB-AM014</name>
+</rtept>
+<rtept lat="56.7774800755482" lon="-4.99023365022765">
+<ele>205.520553503555</ele>
+<name>AB-AM015</name>
+</rtept>
+<rtept lat="56.7767544588455" lon="-4.98973253872683">
+<ele>222.756849922954</ele>
+<name>AB-AM016</name>
+</rtept>
+<rtept lat="56.7763033927422" lon="-4.98903456199378">
+<ele>229.510307697828</ele>
+<name>AB-AM017</name>
+</rtept>
+<rtept lat="56.7755581412146" lon="-4.98835448209977">
+<ele>225.562585843915</ele>
+<name>AB-AM018</name>
+</rtept>
+<rtept lat="56.7752635890963" lon="-4.98707138285553">
+<ele>235.810502083184</ele>
+<name>AB-AM019</name>
+</rtept>
+<rtept lat="56.7743348878109" lon="-4.98661403316584">
+<ele>226.623310255264</ele>
+<name>AB-AM020</name>
+</rtept>
+<rtept lat="56.7732292616439" lon="-4.98381606624426">
+<ele>225.89997848454</ele>
+<name>AB-AM021</name>
+</rtept>
+<rtept lat="56.7728164861918" lon="-4.98319728509824">
+<ele>222.222434548383</ele>
+<name>AB-AM022</name>
+</rtept>
+<rtept lat="56.7725953546182" lon="-4.98220185455955">
+<ele>221.134891498276</ele>
+<name>AB-AM023</name>
+</rtept>
+<rtept lat="56.7730965843151" lon="-4.97918865941344">
+<ele>249.004141664552</ele>
+<name>AB-AM024</name>
+</rtept>
+<rtept lat="56.7727427758122" lon="-4.97711708775077">
+<ele>224.902318894972</ele>
+<name>AB-AM025</name>
+</rtept>
+<rtept lat="56.7734061640196" lon="-4.97456125258131">
+<ele>218</ele>
+<name>AB-AM026</name>
+</rtept>
+<rtept lat="56.7734798730966" lon="-4.97305465500821">
+<ele>220.98786887955</ele>
+<name>AB-AM027</name>
+</rtept>
+<rtept lat="56.7737009994592" lon="-4.97208612799716">
+<ele>222.270910372866</ele>
+<name>AB-AM028</name>
+</rtept>
+<rtept lat="56.7740253157674" lon="-4.9711176009861">
+<ele>222.179995236034</ele>
+<name>AB-AM029</name>
+</rtept>
+<rtept lat="56.7744823021723" lon="-4.97090237276157">
+<ele>224.158084084653</ele>
+<name>AB-AM030</name>
+</rtept>
+<rtept lat="56.7746002332444" lon="-4.97044501278359">
+<ele>223.87879527996</ele>
+<name>AB-AM031</name>
+</rtept>
+<rtept lat="56.7752488475175" lon="-4.96974552105354">
+<ele>225.214279275994</ele>
+<name>AB-AM032</name>
+</rtept>
+<rtept lat="56.7754109993343" lon="-4.9693957751885">
+<ele>225.968102464453</ele>
+<name>AB-AM033</name>
+</rtept>
+<rtept lat="56.7771255039435" lon="-4.96782172382032">
+<ele>268.161847829518</ele>
+<name>AB-AM034</name>
+</rtept>
+<rtept lat="56.7772431713063" lon="-4.96755327123046">
+<ele>273.732508655757</ele>
+<name>AB-AM035</name>
+</rtept>
+<rtept lat="56.7778511134717" lon="-4.9670342628898">
+<ele>295.995582426658</ele>
+<name>AB-AM036</name>
+</rtept>
+<rtept lat="56.7781844969289" lon="-4.96649735771101">
+<ele>311.588979049866</ele>
+<name>AB-AM037</name>
+</rtept>
+<rtept lat="56.7790375528778" lon="-4.96587096833474">
+<ele>341.283459730726</ele>
+<name>AB-AM038</name>
+</rtept>
+<rtept lat="56.7794395610272" lon="-4.96574569045939">
+<ele>352.765815082169</ele>
+<name>AB-AM039</name>
+</rtept>
+<rtept lat="56.7796552709417" lon="-4.96520878527969">
+<ele>366.605051521282</ele>
+<name>AB-AM040</name>
+</rtept>
+<rtept lat="56.7801847354739" lon="-4.96460029274334">
+<ele>387.002174328438</ele>
+<name>AB-AM041</name>
+</rtept>
+<rtept lat="56.7805180981981" lon="-4.96372334761708">
+<ele>406.581387122837</ele>
+<name>AB-AM042</name>
+</rtept>
+<rtept lat="56.7805943982867" lon="-4.96284826983468">
+<ele>415.208333034813</ele>
+<name>AB-AM043</name>
+</rtept>
+<rtept lat="56.7811297654148" lon="-4.96165261409245">
+<ele>441.077970513745</ele>
+<name>AB-AM044</name>
+</rtept>
+<rtept lat="56.7818229373612" lon="-4.96107849108272">
+<ele>469.003990652881</ele>
+<name>AB-AM045</name>
+</rtept>
+<rtept lat="56.7823133609213" lon="-4.95995782890382">
+<ele>495.439016304639</ele>
+<name>AB-AM046</name>
+</rtept>
+<rtept lat="56.7827308543516" lon="-4.95963703362864">
+<ele>513.683410151632</ele>
+<name>AB-AM047</name>
+</rtept>
+<rtept lat="56.7843070591856" lon="-4.95730491608053">
+<ele>617.005610000858</ele>
+<name>AB-AM048</name>
+</rtept>
+<rtept lat="56.7846206719629" lon="-4.95727065778815">
+<ele>632.91811610893</ele>
+<name>AB-AM049</name>
+</rtept>
+<rtept lat="56.7847694054572" lon="-4.95645703451669">
+<ele>661.454317231836</ele>
+<name>AB-AM050</name>
+</rtept>
+<rtept lat="56.7850127720669" lon="-4.95620107881583">
+<ele>680.296666774347</ele>
+<name>AB-AM051</name>
+</rtept>
+<rtept lat="56.785091435923" lon="-4.95637102885258">
+<ele>680.314103727478</ele>
+<name>AB-AM052</name>
+</rtept>
+<rtept lat="56.7855409240329" lon="-4.95515528411406">
+<ele>734.317725342772</ele>
+<name>AB-AM053</name>
+</rtept>
+<rtept lat="56.7858468700167" lon="-4.95498939468668">
+<ele>748.371854832495</ele>
+<name>AB-AM054</name>
+</rtept>
+<rtept lat="56.7866411163099" lon="-4.9525757650978">
+<ele>810.142022316024</ele>
+<name>AB-AM055</name>
+</rtept>
+<rtept lat="56.7875421274025" lon="-4.95142161534219">
+<ele>805.503928764559</ele>
+<name>AB-AM056</name>
+</rtept>
+<rtept lat="56.7879166096754" lon="-4.94987885301197">
+<ele>830.21187673135</ele>
+<name>AB-AM057</name>
+</rtept>
+<rtept lat="56.7877995401306" lon="-4.94814024990841">
+<ele>853.194510867044</ele>
+<name>AB-AM058</name>
+</rtept>
+<rtept lat="56.7879142818964" lon="-4.94769725247309">
+<ele>859.465012161751</ele>
+<name>AB-AM059</name>
+</rtept>
+<rtept lat="56.7877553177602" lon="-4.94712140834094">
+<ele>869.690825709773</ele>
+<name>AB-AM060</name>
+</rtept>
+<rtept lat="56.7878036214922" lon="-4.946142582215">
+<ele>884.427375620433</ele>
+<name>AB-AM061</name>
+</rtept>
+<rtept lat="56.7876203718472" lon="-4.9458334223954">
+<ele>886.622086045362</ele>
+<name>AB-AM062</name>
+</rtept>
+<rtept lat="56.7877191438739" lon="-4.94454411969175">
+<ele>911.87871589694</ele>
+<name>AB-AM063</name>
+</rtept>
+<rtept lat="56.788405603755" lon="-4.94181382322978">
+<ele>956.385087006026</ele>
+<name>AB-AM064</name>
+</rtept>
+<rtept lat="56.789075234333" lon="-4.94145256951779">
+<ele>917.195031381813</ele>
+<name>AB-AM065</name>
+</rtept>
+<rtept lat="56.7900425778727" lon="-4.94120972503339">
+<ele>897.301860028493</ele>
+<name>AB-AM066</name>
+</rtept>
+<rtept lat="56.7910709750558" lon="-4.93956371802631">
+<ele>885.644725063052</ele>
+<name>AB-AM067</name>
+</rtept>
+<rtept lat="56.7920745400926" lon="-4.93969617865503">
+<ele>924.681801628768</ele>
+<name>AB-AM068</name>
+</rtept>
+<rtept lat="56.7925702671301" lon="-4.93892349165785">
+<ele>930.409885902202</ele>
+<name>AB-AM069</name>
+</rtept>
+<rtept lat="56.7928483550382" lon="-4.93916633614225">
+<ele>951.873507555503</ele>
+<name>AB-AM070</name>
+</rtept>
+<rtept lat="56.7933078001079" lon="-4.93887933811496">
+<ele>975.831937345676</ele>
+<name>AB-AM071</name>
+</rtept>
+<rtept lat="56.7937309682187" lon="-4.93797419049005">
+<ele>967.545702462279</ele>
+<name>AB-AM072</name>
+</rtept>
+<rtept lat="56.7941904024756" lon="-4.93850403300178">
+<ele>1014.80839581743</ele>
+<name>AB-AM073</name>
+</rtept>
+<rtept lat="56.7945168391851" lon="-4.94042471210932">
+<ele>1021.44097206215</ele>
+<name>AB-AM074</name>
+</rtept>
+<rtept lat="56.7945651999374" lon="-4.94400114906586">
+<ele>1056.16307122018</ele>
+<name>AB-AM075</name>
+</rtept>
+<rtept lat="56.7948432730531" lon="-4.944795912834">
+<ele>1070.31536688836</ele>
+<name>AB-AM076</name>
+</rtept>
+<rtept lat="56.7948553631418" lon="-4.94574521400176">
+<ele>1061.2253437688</ele>
+<name>AB-AM077</name>
+</rtept>
+<rtept lat="56.7945651999374" lon="-4.946915282883">
+<ele>1077.77077805231</ele>
+<name>AB-AM078</name>
+</rtept>
+<rtept lat="56.794456388157" lon="-4.94777627696496">
+<ele>1073.11006877886</ele>
+<name>AB-AM079</name>
+</rtept>
+<rtept lat="56.7945651999374" lon="-4.94870350136179">
+<ele>1072.72880663031</ele>
+<name>AB-AM080</name>
+</rtept>
+<rtept lat="56.7956243500258" lon="-4.94907880862394">
+<ele>1081.9216377053</ele>
+<name>AB-AM081</name>
+</rtept>
+<rtept lat="56.7963255541214" lon="-4.94987357239205">
+<ele>1092.7790404411</ele>
+<name>AB-AM082</name>
+</rtept>
+<rtept lat="56.7967607776547" lon="-4.95084495033078">
+<ele>1104.94885651092</ele>
+<name>AB-AM083</name>
+</rtept>
+<rtept lat="56.79708719199" lon="-4.95095533418748">
+<ele>1115.92527224163</ele>
+<name>AB-AM084</name>
+</rtept>
+<rtept lat="56.7977762795884" lon="-4.95201501921201">
+<ele>1153.42596090616</ele>
+<name>AB-AM085</name>
+</rtept>
+<rtept lat="56.7981268631554" lon="-4.95221371015455">
+<ele>1164.58352883227</ele>
+<name>AB-AM086</name>
+</rtept>
+<rtept lat="56.7983565540599" lon="-4.95294224360887">
+<ele>1185.81551584976</ele>
+<name>AB-AM087</name>
+</rtept>
+<rtept lat="56.7988563128707" lon="-4.95327463589476">
+<ele>1196.11383279946</ele>
+<name>AB-AM088</name>
+</rtept>
+<rtept lat="56.7991827089644" lon="-4.95398109257707">
+<ele>1215.83923232087</ele>
+<name>AB-AM089</name>
+</rtept>
+<rtept lat="56.799908023444" lon="-4.95429016737637">
+<ele>1224.44606611521</ele>
+<name>AB-AM090</name>
+</rtept>
+<rtept lat="56.8004640883761" lon="-4.95486416343098">
+<ele>1223.29731229446</ele>
+<name>AB-AM091</name>
+</rtept>
+<rtept lat="56.8010176064434" lon="-4.95490738566295">
+<ele>1213.21714159324</ele>
+<name>AB-AM092</name>
+</rtept>
+<rtept lat="56.8013923356701" lon="-4.9566293738269">
+<ele>1190.97506303796</ele>
+<name>AB-AM093</name>
+</rtept>
+<rtept lat="56.801875851719" lon="-4.95802021042161">
+<ele>1156.41372305213</ele>
+<name>AB-AM094</name>
+</rtept>
+<rtept lat="56.8020934319064" lon="-4.95912404898903">
+<ele>1116.52710413958</ele>
+<name>AB-AM095</name>
+</rtept>
+<rtept lat="56.8024802380106" lon="-4.95980842890043">
+<ele>1087.97377880345</ele>
+<name>AB-AM096</name>
+</rtept>
+<rtept lat="56.8037621525146" lon="-4.95981078300525">
+<ele>1084.34037532807</ele>
+<name>AB-AM097</name>
+</rtept>
+<rtept lat="56.804439030448" lon="-4.95992116686202">
+<ele>1083.7809902407</ele>
+<name>AB-AM098</name>
+</rtept>
+<rtept lat="56.8046203349618" lon="-4.96016401134642">
+<ele>1087.91421807807</ele>
+<name>AB-AM099</name>
+</rtept>
+<rtept lat="56.8050071149946" lon="-4.96014193457549">
+<ele>1087.85184144658</ele>
+<name>AB-AM100</name>
+</rtept>
+<rtept lat="56.8054905844231" lon="-4.9606938538592">
+<ele>1100.58190580076</ele>
+<name>AB-AM101</name>
+</rtept>
+<rtept lat="56.8058773554765" lon="-4.96073800740103">
+<ele>1105.8133864217</ele>
+<name>AB-AM102</name>
+</rtept>
+<rtept lat="56.8069530414847" lon="-4.96144446408439">
+<ele>1140.53200092076</ele>
+<name>AB-AM103</name>
+</rtept>
+<rtept lat="56.8079565355956" lon="-4.96093534943449">
+<ele>1163.019469993</ele>
+<name>AB-AM104</name>
+</rtept>
+<rtept lat="56.8121017572493" lon="-4.96093534943449">
+<ele>1206.71401958724</ele>
+<name>AB-AM105</name>
+</rtept>
+<rtept lat="56.8129476645233" lon="-4.96173011320261">
+<ele>1211.50559627096</ele>
+<name>AB-AM106</name>
+</rtept>
+<rtept lat="56.8120534191141" lon="-4.96089119589158">
+<ele>1206.42491091129</ele>
+<name>AB-AM107</name>
+</rtept>
+<rtept lat="56.8097210300088" lon="-4.96104573329123">
+<ele>1193.3250366034</ele>
+<name>AB-AM108</name>
+</rtept>
+<rtept lat="56.807847762674" lon="-4.96203918800083">
+<ele>1163.69020251185</ele>
+<name>AB-AM109</name>
+</rtept>
+<rtept lat="56.8064578586664" lon="-4.96340794782466">
+<ele>1131.81882700185</ele>
+<name>AB-AM110</name>
+</rtept>
+<rtept lat="56.8059985747089" lon="-4.96466632379065">
+<ele>1089.11775383133</ele>
+<name>AB-AM111</name>
+</rtept>
+<rtept lat="56.8059260556748" lon="-4.96528447338821">
+<ele>1064.8553956377</ele>
+<name>AB-AM112</name>
+</rtept>
+<rtept lat="56.8065182903471" lon="-4.9680440698057">
+<ele>941.305829678111</ele>
+<name>AB-AM113</name>
+</rtept>
+<rtept lat="56.8065787219305" lon="-4.96875052648906">
+<ele>913.265163672576</ele>
+<name>AB-AM114</name>
+</rtept>
+<rtept lat="56.8067237573328" lon="-4.96905960128731">
+<ele>900.065532998462</ele>
+<name>AB-AM115</name>
+</rtept>
+<rtept lat="56.8065787219305" lon="-4.9713555855069">
+<ele>830.909395239178</ele>
+<name>AB-AM116</name>
+</rtept>
+<rtept lat="56.8058051790023" lon="-4.97151007736215">
+<ele>828.379889029201</ele>
+<name>AB-AM117</name>
+</rtept>
+<rtept lat="56.8038108441563" lon="-4.97139969350539">
+<ele>785.164283646844</ele>
+<name>AB-AM118</name>
+</rtept>
+<rtept lat="56.8011026826096" lon="-4.97154986371027">
+<ele>669.563297150495</ele>
+<name>AB-AM119</name>
+</rtept>
+<rtept lat="56.7993982256368" lon="-4.97207970622301">
+<ele>628.492828695896</ele>
+<name>AB-AM120</name>
+</rtept>
+<rtept lat="56.7985157458383" lon="-4.97313939124646">
+<ele>613.374276161893</ele>
+<name>AB-AM121</name>
+</rtept>
+<rtept lat="56.7983344118007" lon="-4.97309523770463">
+<ele>611.710452421893</ele>
+<name>AB-AM122</name>
+</rtept>
+<rtept lat="56.7970408702245" lon="-4.97419907627099">
+<ele>602.235061494076</ele>
+<name>AB-AM123</name>
+</rtept>
+<rtept lat="56.7952957492313" lon="-4.97452600715255">
+<ele>595.550710099736</ele>
+<name>AB-AM124</name>
+</rtept>
+<rtept lat="56.7945461651644" lon="-4.97620384177461">
+<ele>580.898919664021</ele>
+<name>AB-AM125</name>
+</rtept>
+<rtept lat="56.7934822136664" lon="-4.97766090868316">
+<ele>558.299763472239</ele>
+<name>AB-AM126</name>
+</rtept>
+<rtept lat="56.7925875038156" lon="-4.97874267047862">
+<ele>541.341636527906</ele>
+<name>AB-AM127</name>
+</rtept>
+<rtept lat="56.7915380948639" lon="-4.9790708590057">
+<ele>525.477989504114</ele>
+<name>AB-AM128</name>
+</rtept>
+<rtept lat="56.7904377835102" lon="-4.9791370893206">
+<ele>511.476706177811</ele>
+<name>AB-AM129</name>
+</rtept>
+<rtept lat="56.789373715456" lon="-4.97902670546387">
+<ele>500.421892743214</ele>
+<name>AB-AM130</name>
+</rtept>
+<rtept lat="56.7887086575924" lon="-4.97911501254862">
+<ele>499.077805669187</ele>
+<name>AB-AM131</name>
+</rtept>
+<rtept lat="56.7880331987077" lon="-4.97805533286223">
+<ele>492.879469974142</ele>
+<name>AB-AM132</name>
+</rtept>
+<rtept lat="56.7876220587271" lon="-4.97809948640514">
+<ele>494.214382724441</ele>
+<name>AB-AM133</name>
+</rtept>
+<rtept lat="56.7866546527615" lon="-4.97708395492356">
+<ele>493.66928372644</ele>
+<name>AB-AM134</name>
+</rtept>
+<rtept lat="56.7863160547794" lon="-4.97573727187168">
+<ele>491.689037314025</ele>
+<name>AB-AM135</name>
+</rtept>
+<rtept lat="56.7856267565863" lon="-4.97578142541462">
+<ele>492.70830263272</ele>
+<name>AB-AM136</name>
+</rtept>
+<rtept lat="56.7854090808414" lon="-4.9756489647859">
+<ele>491.424713482452</ele>
+<name>AB-AM137</name>
+</rtept>
+<rtept lat="56.7849858188328" lon="-4.97666449626749">
+<ele>491.318155470817</ele>
+<name>AB-AM138</name>
+</rtept>
+<rtept lat="56.7846995331169" lon="-4.97679908942718">
+<ele>493.924659289383</ele>
+<name>AB-AM139</name>
+</rtept>
+<rtept lat="56.7844213847884" lon="-4.97613678628673">
+<ele>494.358265357931</ele>
+<name>AB-AM140</name>
+</rtept>
+<rtept lat="56.7837054392852" lon="-4.97570099894782">
+<ele>489.574080716796</ele>
+<name>AB-AM141</name>
+</rtept>
+<rtept lat="56.7830583756748" lon="-4.97571889578677">
+<ele>481.704207135136</ele>
+<name>AB-AM142</name>
+</rtept>
+<rtept lat="56.7823328668406" lon="-4.9753788558402">
+<ele>467.496890184516</ele>
+<name>AB-AM143</name>
+</rtept>
+<rtept lat="56.7817838238024" lon="-4.97460929174954">
+<ele>449.705968599627</ele>
+<name>AB-AM144</name>
+</rtept>
+<rtept lat="56.7815092992704" lon="-4.97394710869449">
+<ele>437.954028429082</ele>
+<name>AB-AM145</name>
+</rtept>
+<rtept lat="56.7812641863841" lon="-4.97400079921232">
+<ele>433.481130245123</ele>
+<name>AB-AM146</name>
+</rtept>
+<rtept lat="56.7806072759511" lon="-4.97358917190806">
+<ele>405.995879750552</ele>
+<name>AB-AM147</name>
+</rtept>
+<rtept lat="56.779335113907" lon="-4.97216989744518">
+<ele>359.187938105506</ele>
+<name>AB-AM148</name>
+</rtept>
+<rtept lat="56.7791586225635" lon="-4.97182985749856">
+<ele>351.289764549076</ele>
+<name>AB-AM149</name>
+</rtept>
+<rtept lat="56.7789036891568" lon="-4.97175827014095">
+<ele>344.178377128974</ele>
+<name>AB-AM150</name>
+</rtept>
+<rtept lat="56.7778839382119" lon="-4.97055918190708">
+<ele>302.810951288791</ele>
+<name>AB-AM151</name>
+</rtept>
+<rtept lat="56.7771975517792" lon="-4.97016545144189">
+<ele>275.470029502993</ele>
+<name>AB-AM152</name>
+</rtept>
+<rtept lat="56.7768739652494" lon="-4.97038021351389">
+<ele>268.791677493443</ele>
+<name>AB-AM153</name>
+</rtept>
+<rtept lat="56.7766288220812" lon="-4.96989699885202">
+<ele>254.562469050007</ele>
+<name>AB-AM154</name>
+</rtept>
+<rtept lat="56.7761287250528" lon="-4.96962854626307">
+<ele>239.035826472432</ele>
+<name>AB-AM155</name>
+</rtept>
+<rtept lat="56.7758247412495" lon="-4.96970013361988">
+<ele>233.23924343581</ele>
+<name>AB-AM156</name>
+</rtept>
+<rtept lat="56.7757364874262" lon="-4.96984330833428">
+<ele>232.04898925319</ele>
+<name>AB-AM157</name>
+</rtept>
+<rtept lat="56.77523170102" lon="-4.96974315498934">
+<ele>225.253443922033</ele>
+<name>AB-AM158</name>
+</rtept>
+<rtept lat="56.7746002332444" lon="-4.97044501278359">
+<ele>223.87879527996</ele>
+<name>AB-AM159</name>
+</rtept>
+<rtept lat="56.7744823021723" lon="-4.97090237276157">
+<ele>224.158084084653</ele>
+<name>AB-AM160</name>
+</rtept>
+<rtept lat="56.7740253157674" lon="-4.9711176009861">
+<ele>222.179995236034</ele>
+<name>AB-AM161</name>
+</rtept>
+<rtept lat="56.7737009994592" lon="-4.97208612799716">
+<ele>222.270910372866</ele>
+<name>AB-AM162</name>
+</rtept>
+<rtept lat="56.7734798730966" lon="-4.97305465500821">
+<ele>220.98786887955</ele>
+<name>AB-AM163</name>
+</rtept>
+<rtept lat="56.7734061640196" lon="-4.97456125258131">
+<ele>218</ele>
+<name>AB-AM164</name>
+</rtept>
+<rtept lat="56.7727427758122" lon="-4.97711708775077">
+<ele>224.902318894972</ele>
+<name>AB-AM165</name>
+</rtept>
+<rtept lat="56.7730965843151" lon="-4.97918865941344">
+<ele>249.004141664552</ele>
+<name>AB-AM166</name>
+</rtept>
+<rtept lat="56.7725953546182" lon="-4.98220185455955">
+<ele>221.134891498276</ele>
+<name>AB-AM167</name>
+</rtept>
+<rtept lat="56.7728164861918" lon="-4.98319728509824">
+<ele>222.222434548383</ele>
+<name>AB-AM168</name>
+</rtept>
+<rtept lat="56.7732292616439" lon="-4.98381606624426">
+<ele>225.89997848454</ele>
+<name>AB-AM169</name>
+</rtept>
+<rtept lat="56.7743348878109" lon="-4.98661403316584">
+<ele>226.623310255264</ele>
+<name>AB-AM170</name>
+</rtept>
+<rtept lat="56.7752635890963" lon="-4.98707138285553">
+<ele>235.810502083184</ele>
+<name>AB-AM171</name>
+</rtept>
+<rtept lat="56.7755581412146" lon="-4.98835448209977">
+<ele>225.562585843915</ele>
+<name>AB-AM172</name>
+</rtept>
+<rtept lat="56.7763033927422" lon="-4.98903456199378">
+<ele>229.510307697828</ele>
+<name>AB-AM173</name>
+</rtept>
+<rtept lat="56.7767544588455" lon="-4.98973253872683">
+<ele>222.756849922954</ele>
+<name>AB-AM174</name>
+</rtept>
+<rtept lat="56.7774800755482" lon="-4.99023365022765">
+<ele>205.520553503555</ele>
+<name>AB-AM175</name>
+</rtept>
+<rtept lat="56.7776467692955" lon="-4.99017995970985">
+<ele>210.704667346995</ele>
+<name>AB-AM176</name>
+</rtept>
+<rtept lat="56.7787351632075" lon="-4.99125377006914">
+<ele>194.98803824948</ele>
+<name>AB-AM177</name>
+</rtept>
+<rtept lat="56.778950877171" lon="-4.99128956374796">
+<ele>204.54560695446</ele>
+<name>AB-AM178</name>
+</rtept>
+<rtept lat="56.7793921064164" lon="-4.99182646892672">
+<ele>204.425144633278</ele>
+<name>AB-AM179</name>
+</rtept>
+<rtept lat="56.7793626912949" lon="-4.99277500141062">
+<ele>192.885006868746</ele>
+<name>AB-AM180</name>
+</rtept>
+<rtept lat="56.7787939944113" lon="-4.99411726435969">
+<ele>169.530221245699</ele>
+<name>AB-AM181</name>
+</rtept>
+<rtept lat="56.7788626306996" lon="-4.9944394074673">
+<ele>177.04984472608</ele>
+<name>AB-AM182</name>
+</rtept>
+<rtept lat="56.7779409329254" lon="-4.99647964714859">
+<ele>148.093164342643</ele>
+<name>AB-AM183</name>
+</rtept>
+<rtept lat="56.7779703491614" lon="-4.99681968709601">
+<ele>150.562106470113</ele>
+<name>AB-AM184</name>
+</rtept>
+<rtept lat="56.7778821003836" lon="-4.99719552072142">
+<ele>149.305857170753</ele>
+<name>AB-AM185</name>
+</rtept>
+<rtept lat="56.7779311275079" lon="-4.99773242590106">
+<ele>151.970084327064</ele>
+<name>AB-AM186</name>
+</rtept>
+<rtept lat="56.7775683252715" lon="-4.99868095838494">
+<ele>140.765261307292</ele>
+<name>AB-AM187</name>
+</rtept>
+<rtept lat="56.7776173529317" lon="-5.00010653815423">
+<ele>144.383744939673</ele>
+<name>AB-AM188</name>
+</rtept>
+<rtept lat="56.7774016313016" lon="-5.00094768960253">
+<ele>139.803482894797</ele>
+<name>AB-AM189</name>
+</rtept>
+</rte>
+</gpx>

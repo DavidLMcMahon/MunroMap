@@ -1,0 +1,1030 @@
+<?xml version="1.0"?>
+<gpx xmlns="http://www.topografix.com/GPX/1/1" version="1.1" creator="Walkhighlands">
+<metadata>
+	<desc>GPX file from Walkhighlands; file is copyright Walkhighlands and must not be publicly shared on other websites. Do not remove this notice.</desc>
+	<copyright author="Walkhighlands"><year>2019</year></copyright>
+</metadata>
+<rte>
+<name>Beinn a&#039; Chlachair, Geal Chàrn &amp; Creag Pitridh</name>
+<rtept lat="56.912243" lon="-4.575009">
+<ele>258</ele>
+<name>BaC001</name>
+</rtept>
+<rtept lat="56.911936" lon="-4.576287">
+<ele>255.2</ele>
+<name>BaC002</name>
+</rtept>
+<rtept lat="56.91173" lon="-4.576418">
+<ele>254.4</ele>
+<name>BaC003</name>
+</rtept>
+<rtept lat="56.910743" lon="-4.576038">
+<ele>254.2</ele>
+<name>BaC004</name>
+</rtept>
+<rtept lat="56.910297" lon="-4.575058">
+<ele>254.8</ele>
+<name>BaC005</name>
+</rtept>
+<rtept lat="56.909936" lon="-4.574639">
+<ele>255.4</ele>
+<name>BaC006</name>
+</rtept>
+<rtept lat="56.9099052723956" lon="-4.57370530252076">
+<ele>253.76181732802</ele>
+<name>BaC007</name>
+</rtept>
+<rtept lat="56.9103070696885" lon="-4.57252382273686">
+<ele>255.675261399409</ele>
+<name>BaC008</name>
+</rtept>
+<rtept lat="56.910353" lon="-4.571843">
+<ele>256</ele>
+<name>BaC009</name>
+</rtept>
+<rtept lat="56.909839" lon="-4.569659">
+<ele>263</ele>
+<name>BaC010</name>
+</rtept>
+<rtept lat="56.909588" lon="-4.569134">
+<ele>263.6</ele>
+<name>BaC011</name>
+</rtept>
+<rtept lat="56.9089987782528" lon="-4.56866851715244">
+<ele>259.214235595552</ele>
+<name>BaC012</name>
+</rtept>
+<rtept lat="56.9082070425343" lon="-4.56766132343694">
+<ele>261.175323282576</ele>
+<name>BaC013</name>
+</rtept>
+<rtept lat="56.907318" lon="-4.56578">
+<ele>266.8</ele>
+<name>BaC014</name>
+</rtept>
+<rtept lat="56.906184" lon="-4.565399">
+<ele>267.6</ele>
+<name>BaC015</name>
+</rtept>
+<rtept lat="56.905344" lon="-4.56579">
+<ele>268</ele>
+<name>BaC016</name>
+</rtept>
+<rtept lat="56.904896" lon="-4.565747">
+<ele>268.8</ele>
+<name>BaC017</name>
+</rtept>
+<rtept lat="56.904193" lon="-4.565052">
+<ele>269.8</ele>
+<name>BaC018</name>
+</rtept>
+<rtept lat="56.904072" lon="-4.564629">
+<ele>270.6</ele>
+<name>BaC019</name>
+</rtept>
+<rtept lat="56.904069" lon="-4.559896">
+<ele>276.8</ele>
+<name>BaC020</name>
+</rtept>
+<rtept lat="56.90428" lon="-4.558808">
+<ele>285.2</ele>
+<name>BaC021</name>
+</rtept>
+<rtept lat="56.90472" lon="-4.557833">
+<ele>291.8</ele>
+<name>BaC022</name>
+</rtept>
+<rtept lat="56.9047" lon="-4.557672">
+<ele>292.2</ele>
+<name>BaC023</name>
+</rtept>
+<rtept lat="56.903663" lon="-4.557427">
+<ele>296.2</ele>
+<name>BaC024</name>
+</rtept>
+<rtept lat="56.902235" lon="-4.558478">
+<ele>298.8</ele>
+<name>BaC025</name>
+</rtept>
+<rtept lat="56.90128" lon="-4.558481">
+<ele>300.2</ele>
+<name>BaC026</name>
+</rtept>
+<rtept lat="56.900436" lon="-4.558093">
+<ele>303.6</ele>
+<name>BaC027</name>
+</rtept>
+<rtept lat="56.899458" lon="-4.557227">
+<ele>306.6</ele>
+<name>BaC028</name>
+</rtept>
+<rtept lat="56.898799" lon="-4.556173">
+<ele>309.8</ele>
+<name>BaC029</name>
+</rtept>
+<rtept lat="56.897105" lon="-4.55538">
+<ele>319.4</ele>
+<name>BaC030</name>
+</rtept>
+<rtept lat="56.896107" lon="-4.55462">
+<ele>325</ele>
+<name>BaC031</name>
+</rtept>
+<rtept lat="56.89593" lon="-4.554293">
+<ele>325.6</ele>
+<name>BaC032</name>
+</rtept>
+<rtept lat="56.895793" lon="-4.553235">
+<ele>327.8</ele>
+<name>BaC033</name>
+</rtept>
+<rtept lat="56.896128" lon="-4.551044">
+<ele>333.8</ele>
+<name>BaC034</name>
+</rtept>
+<rtept lat="56.895896" lon="-4.548613">
+<ele>340.2</ele>
+<name>BaC035</name>
+</rtept>
+<rtept lat="56.89557" lon="-4.5472">
+<ele>343.2</ele>
+<name>BaC036</name>
+</rtept>
+<rtept lat="56.894582" lon="-4.544131">
+<ele>350.2</ele>
+<name>BaC037</name>
+</rtept>
+<rtept lat="56.893579" lon="-4.54245">
+<ele>354</ele>
+<name>BaC038</name>
+</rtept>
+<rtept lat="56.893303" lon="-4.539645">
+<ele>358.4</ele>
+<name>BaC039</name>
+</rtept>
+<rtept lat="56.893562" lon="-4.538777">
+<ele>359.6</ele>
+<name>BaC040</name>
+</rtept>
+<rtept lat="56.893728" lon="-4.53705">
+<ele>360</ele>
+<name>BaC041</name>
+</rtept>
+<rtept lat="56.894271" lon="-4.534772">
+<ele>360.4</ele>
+<name>BaC042</name>
+</rtept>
+<rtept lat="56.894862" lon="-4.533921">
+<ele>359.4</ele>
+<name>BaC043</name>
+</rtept>
+<rtept lat="56.895624" lon="-4.531264">
+<ele>358</ele>
+<name>BaC044</name>
+</rtept>
+<rtept lat="56.896388" lon="-4.530066">
+<ele>357.4</ele>
+<name>BaC045</name>
+</rtept>
+<rtept lat="56.896767" lon="-4.529039">
+<ele>357</ele>
+<name>BaC046</name>
+</rtept>
+<rtept lat="56.896796" lon="-4.528364">
+<ele>357.2</ele>
+<name>BaC047</name>
+</rtept>
+<rtept lat="56.897166" lon="-4.528055">
+<ele>356</ele>
+<name>BaC048</name>
+</rtept>
+<rtept lat="56.897829" lon="-4.526905">
+<ele>354.6</ele>
+<name>BaC049</name>
+</rtept>
+<rtept lat="56.897986" lon="-4.525964">
+<ele>353.4</ele>
+<name>BaC050</name>
+</rtept>
+<rtept lat="56.897556" lon="-4.524897">
+<ele>353.2</ele>
+<name>BaC051</name>
+</rtept>
+<rtept lat="56.897" lon="-4.524611">
+<ele>353.2</ele>
+<name>BaC052</name>
+</rtept>
+<rtept lat="56.895733" lon="-4.524473">
+<ele>354</ele>
+<name>BaC053</name>
+</rtept>
+<rtept lat="56.895098" lon="-4.523509">
+<ele>356.4</ele>
+<name>BaC054</name>
+</rtept>
+<rtept lat="56.893855" lon="-4.522824">
+<ele>361.6</ele>
+<name>BaC055</name>
+</rtept>
+<rtept lat="56.892657" lon="-4.521889">
+<ele>372</ele>
+<name>BaC056</name>
+</rtept>
+<rtept lat="56.891669" lon="-4.519368">
+<ele>399.4</ele>
+<name>BaC057</name>
+</rtept>
+<rtept lat="56.891421" lon="-4.518997">
+<ele>404.6</ele>
+<name>BaC058</name>
+</rtept>
+<rtept lat="56.890601" lon="-4.516108">
+<ele>436.4</ele>
+<name>BaC059</name>
+</rtept>
+<rtept lat="56.890265" lon="-4.513845">
+<ele>451.8</ele>
+<name>BaC060</name>
+</rtept>
+<rtept lat="56.890456" lon="-4.511002">
+<ele>471.4</ele>
+<name>BaC061</name>
+</rtept>
+<rtept lat="56.890067" lon="-4.506885">
+<ele>507.6</ele>
+<name>BaC062</name>
+</rtept>
+<rtept lat="56.889557" lon="-4.50524">
+<ele>527.4</ele>
+<name>BaC063</name>
+</rtept>
+<rtept lat="56.889112" lon="-4.503047">
+<ele>553.2</ele>
+<name>BaC064</name>
+</rtept>
+<rtept lat="56.888729" lon="-4.502361">
+<ele>563.8</ele>
+<name>BaC065</name>
+</rtept>
+<rtept lat="56.8884332342594" lon="-4.50070487920745">
+<ele>583.677408170677</ele>
+<name>BaC066</name>
+</rtept>
+<rtept lat="56.8878804546224" lon="-4.49967627127334">
+<ele>595.553887642506</ele>
+<name>BaC067</name>
+</rtept>
+<rtept lat="56.8874482723566" lon="-4.49944710006084">
+<ele>603.57045476587</ele>
+<name>BaC068</name>
+</rtept>
+<rtept lat="56.8872052170373" lon="-4.49892847435498">
+<ele>610.005389932796</ele>
+<name>BaC069</name>
+</rtept>
+<rtept lat="56.8864066553916" lon="-4.49868470285373">
+<ele>616.404040949368</ele>
+<name>BaC070</name>
+</rtept>
+<rtept lat="56.8859341878532" lon="-4.49822301883423">
+<ele>626.922096178734</ele>
+<name>BaC071</name>
+</rtept>
+<rtept lat="56.8844127681392" lon="-4.4981739905242">
+<ele>646.790873870588</ele>
+<name>BaC072</name>
+</rtept>
+<rtept lat="56.8837657064401" lon="-4.49790425062482">
+<ele>664.833237501612</ele>
+<name>BaC073</name>
+</rtept>
+<rtept lat="56.8831941071734" lon="-4.49790549949654">
+<ele>679.94983749459</ele>
+<name>BaC074</name>
+</rtept>
+<rtept lat="56.8829983509039" lon="-4.49825687295977">
+<ele>686.509052193128</ele>
+<name>BaC075</name>
+</rtept>
+<rtept lat="56.882712" lon="-4.499478">
+<ele>698</ele>
+<name>BaC076</name>
+</rtept>
+<rtept lat="56.881822" lon="-4.500413">
+<ele>733</ele>
+<name>BaC077</name>
+</rtept>
+<rtept lat="56.881629" lon="-4.500793">
+<ele>740.8</ele>
+<name>BaC078</name>
+</rtept>
+<rtept lat="56.88155" lon="-4.501348">
+<ele>746.6</ele>
+<name>BaC079</name>
+</rtept>
+<rtept lat="56.881246" lon="-4.501688">
+<ele>759.4</ele>
+<name>BaC080</name>
+</rtept>
+<rtept lat="56.880739" lon="-4.502787">
+<ele>787.8</ele>
+<name>BaC081</name>
+</rtept>
+<rtept lat="56.880249" lon="-4.503153">
+<ele>808.2</ele>
+<name>BaC082</name>
+</rtept>
+<rtept lat="56.879501" lon="-4.504343">
+<ele>838.6</ele>
+<name>BaC083</name>
+</rtept>
+<rtept lat="56.878984" lon="-4.504493">
+<ele>852</ele>
+<name>BaC084</name>
+</rtept>
+<rtept lat="56.878256" lon="-4.503942">
+<ele>870.2</ele>
+<name>BaC085</name>
+</rtept>
+<rtept lat="56.877679" lon="-4.502709">
+<ele>900.2</ele>
+<name>BaC086</name>
+</rtept>
+<rtept lat="56.877373" lon="-4.502564">
+<ele>901.4</ele>
+<name>BaC087</name>
+</rtept>
+<rtept lat="56.877245" lon="-4.502303">
+<ele>907.4</ele>
+<name>BaC088</name>
+</rtept>
+<rtept lat="56.8765575805738" lon="-4.50215030568683">
+<ele>921.858695026778</ele>
+<name>BaC089</name>
+</rtept>
+<rtept lat="56.8757068824986" lon="-4.5014139501478">
+<ele>947.973901459586</ele>
+<name>BaC090</name>
+</rtept>
+<rtept lat="56.875094" lon="-4.500261">
+<ele>961</ele>
+<name>BaC091</name>
+</rtept>
+<rtept lat="56.8741679545803" lon="-4.50008512988121">
+<ele>977.375441244296</ele>
+<name>BaC092</name>
+</rtept>
+<rtept lat="56.8738311694253" lon="-4.49984928248678">
+<ele>987.418308182574</ele>
+<name>BaC093</name>
+</rtept>
+<rtept lat="56.8727884817711" lon="-4.50008328010237">
+<ele>1004.34891395894</ele>
+<name>BaC094</name>
+</rtept>
+<rtept lat="56.8715793758733" lon="-4.5007738705644">
+<ele>1022.63353892664</ele>
+<name>BaC095</name>
+</rtept>
+<rtept lat="56.8708313903436" lon="-4.50154181054921">
+<ele>1026.45613248823</ele>
+<name>BaC096</name>
+</rtept>
+<rtept lat="56.8698222754543" lon="-4.50346333579136">
+<ele>1034.75051700517</ele>
+<name>BaC097</name>
+</rtept>
+<rtept lat="56.8693915014908" lon="-4.50518058314816">
+<ele>1044.40326329563</ele>
+<name>BaC098</name>
+</rtept>
+<rtept lat="56.8693427400948" lon="-4.50792274876993">
+<ele>1066.16286797837</ele>
+<name>BaC099</name>
+</rtept>
+<rtept lat="56.8695522574252" lon="-4.50970581289589">
+<ele>1083.43315573834</ele>
+<name>BaC100</name>
+</rtept>
+<rtept lat="56.8693548442041" lon="-4.50794653375262">
+<ele>1066.34945789828</ele>
+<name>BaC101</name>
+</rtept>
+<rtept lat="56.8694101188186" lon="-4.50519331584462">
+<ele>1044.29126329563</ele>
+<name>BaC102</name>
+</rtept>
+<rtept lat="56.8697915529702" lon="-4.50342681996093">
+<ele>1035.12902105384</ele>
+<name>BaC103</name>
+</rtept>
+<rtept lat="56.8704660957218" lon="-4.50147309732111">
+<ele>1030.08781340896</ele>
+<name>BaC104</name>
+</rtept>
+<rtept lat="56.8710273832588" lon="-4.50077538588544">
+<ele>1028.61951887898</ele>
+<name>BaC105</name>
+</rtept>
+<rtept lat="56.8712514629387" lon="-4.49900975711657">
+<ele>1024.05116801916</ele>
+<name>BaC106</name>
+</rtept>
+<rtept lat="56.8716409579802" lon="-4.4980937514836">
+<ele>1019.65282126267</ele>
+<name>BaC107</name>
+</rtept>
+<rtept lat="56.8731665808611" lon="-4.49698927297202">
+<ele>1003.31670431462</ele>
+<name>BaC108</name>
+</rtept>
+<rtept lat="56.8735634908685" lon="-4.49601625289805">
+<ele>997.003204394307</ele>
+<name>BaC109</name>
+</rtept>
+<rtept lat="56.8765759530894" lon="-4.49196605646579">
+<ele>955.089028839723</ele>
+<name>BaC110</name>
+</rtept>
+<rtept lat="56.8777546996773" lon="-4.48648352585425">
+<ele>962.976460511014</ele>
+<name>BaC111</name>
+</rtept>
+<rtept lat="56.8779027326819" lon="-4.4847354346171">
+<ele>961.778588697253</ele>
+<name>BaC112</name>
+</rtept>
+<rtept lat="56.8784312656745" lon="-4.48441433191998">
+<ele>961.947168019156</ele>
+<name>BaC113</name>
+</rtept>
+<rtept lat="56.8793471322208" lon="-4.48328014506826">
+<ele>952.13894081562</ele>
+<name>BaC114</name>
+</rtept>
+<rtept lat="56.8800192112089" lon="-4.48175055631306">
+<ele>932.952746211471</ele>
+<name>BaC115</name>
+</rtept>
+<rtept lat="56.8812376311244" lon="-4.48026860725292">
+<ele>913.778932087923</ele>
+<name>BaC116</name>
+</rtept>
+<rtept lat="56.8815982470931" lon="-4.4801661050478">
+<ele>908.278223777742</ele>
+<name>BaC117</name>
+</rtept>
+<rtept lat="56.8818394614841" lon="-4.47942369033122">
+<ele>906.182111433408</ele>
+<name>BaC118</name>
+</rtept>
+<rtept lat="56.8822440551115" lon="-4.47932409173425">
+<ele>901.281040560188</ele>
+<name>BaC119</name>
+</rtept>
+<rtept lat="56.8825866022177" lon="-4.47886415648742">
+<ele>887.221681546019</ele>
+<name>BaC120</name>
+</rtept>
+<rtept lat="56.8829861837336" lon="-4.47901702537647">
+<ele>865.503731381518</ele>
+<name>BaC121</name>
+</rtept>
+<rtept lat="56.8832254745433" lon="-4.47868813600058">
+<ele>848.619156159418</ele>
+<name>BaC122</name>
+</rtept>
+<rtept lat="56.8835589087796" lon="-4.47868723626972">
+<ele>831.834416832916</ele>
+<name>BaC123</name>
+</rtept>
+<rtept lat="56.8836848838889" lon="-4.47836232746875">
+<ele>824.904278649927</ele>
+<name>BaC124</name>
+</rtept>
+<rtept lat="56.8840401267446" lon="-4.47821347887359">
+<ele>813.045145285664</ele>
+<name>BaC125</name>
+</rtept>
+<rtept lat="56.8841510691761" lon="-4.47864601425258">
+<ele>805.090797928884</ele>
+<name>BaC126</name>
+</rtept>
+<rtept lat="56.8844412084125" lon="-4.4786077718599">
+<ele>798.706797928894</ele>
+<name>BaC127</name>
+</rtept>
+<rtept lat="56.8850202522528" lon="-4.47891043516875">
+<ele>782.00175978116</ele>
+<name>BaC128</name>
+</rtept>
+<rtept lat="56.8856486769019" lon="-4.47989441097167">
+<ele>760.855748155933</ele>
+<name>BaC129</name>
+</rtept>
+<rtept lat="56.885704008598" lon="-4.48090938050743">
+<ele>752.504612206561</ele>
+<name>BaC130</name>
+</rtept>
+<rtept lat="56.8866347694123" lon="-4.48155719716303">
+<ele>735.214119578381</ele>
+<name>BaC131</name>
+</rtept>
+<rtept lat="56.8865865207275" lon="-4.48143909440191">
+<ele>741.076354132221</ele>
+<name>BaC132</name>
+</rtept>
+<rtept lat="56.8870410528018" lon="-4.48107508250914">
+<ele>739.256579017011</ele>
+<name>BaC133</name>
+</rtept>
+<rtept lat="56.887815165015" lon="-4.4812050867564">
+<ele>743.389188618819</ele>
+<name>BaC134</name>
+</rtept>
+<rtept lat="56.8890508705454" lon="-4.48084107486363">
+<ele>760.016849076166</ele>
+<name>BaC135</name>
+</rtept>
+<rtept lat="56.890223131689" lon="-4.48090842557286">
+<ele>778.421370375622</ele>
+<name>BaC136</name>
+</rtept>
+<rtept lat="56.8906918221858" lon="-4.48051841283117">
+<ele>789.726614676044</ele>
+<name>BaC137</name>
+</rtept>
+<rtept lat="56.8920197466663" lon="-4.4777493223657">
+<ele>845.797581720334</ele>
+<name>BaC138</name>
+</rtept>
+<rtept lat="56.8923037885563" lon="-4.47739831089868">
+<ele>855.525790232141</ele>
+<name>BaC139</name>
+</rtept>
+<rtept lat="56.8926020302164" lon="-4.47517523827238">
+<ele>893.014012389002</ele>
+<name>BaC140</name>
+</rtept>
+<rtept lat="56.892957076708" lon="-4.47374519155278">
+<ele>916.663943362144</ele>
+<name>BaC141</name>
+</rtept>
+<rtept lat="56.8928150585163" lon="-4.47243214865591">
+<ele>936.224352659565</ele>
+<name>BaC142</name>
+</rtept>
+<rtept lat="56.8930649992008" lon="-4.47033519631009">
+<ele>962.721647440884</ele>
+<name>BaC143</name>
+</rtept>
+<rtept lat="56.8936898710259" lon="-4.46769611009191">
+<ele>992.240543185012</ele>
+<name>BaC144</name>
+</rtept>
+<rtept lat="56.8942437259514" lon="-4.4659670536044">
+<ele>1004.97344378976</ele>
+<name>BaC145</name>
+</rtept>
+<rtept lat="56.8951667992478" lon="-4.46383498395068">
+<ele>1009.25425004507</ele>
+<name>BaC146</name>
+</rtept>
+<rtept lat="56.8951810001974" lon="-4.46334096781192">
+<ele>1007.40945790302</ele>
+<name>BaC147</name>
+</rtept>
+<rtept lat="56.8977746326275" lon="-4.45723030482245">
+<ele>1039.98832751396</ele>
+<name>BaC148</name>
+</rtept>
+<rtept lat="56.8954457664549" lon="-4.46291149042381">
+<ele>1011.27740547273</ele>
+<name>BaC149</name>
+</rtept>
+<rtept lat="56.8951759494038" lon="-4.46334050444017">
+<ele>1007.34040958586</ele>
+<name>BaC150</name>
+</rtept>
+<rtept lat="56.8951759494038" lon="-4.46386052142913">
+<ele>1009.49948582822</ele>
+<name>BaC151</name>
+</rtept>
+<rtept lat="56.8955735738516" lon="-4.46436753799239">
+<ele>1011.72400934079</ele>
+<name>BaC152</name>
+</rtept>
+<rtept lat="56.8957865852075" lon="-4.46681161783971">
+<ele>986.385807089096</ele>
+<name>BaC153</name>
+</rtept>
+<rtept lat="56.8956587785396" lon="-4.4690606913162">
+<ele>961.762321687682</ele>
+<name>BaC154</name>
+</rtept>
+<rtept lat="56.8959640937431" lon="-4.47012672614304">
+<ele>939.05547371984</ele>
+<name>BaC155</name>
+</rtept>
+<rtept lat="56.8960563978722" lon="-4.47330572797975">
+<ele>891.11599513593</ele>
+<name>BaC156</name>
+</rtept>
+<rtept lat="56.8959711940908" lon="-4.4743197611075">
+<ele>882.92638705303</ele>
+<name>BaC157</name>
+</rtept>
+<rtept lat="56.896077698787" lon="-4.47511278701538">
+<ele>874.877381364443</ele>
+<name>BaC158</name>
+</rtept>
+<rtept lat="56.895893090454" lon="-4.47593181377226">
+<ele>867.54668226135</ele>
+<name>BaC159</name>
+</rtept>
+<rtept lat="56.8960350969448" lon="-4.47678984180379">
+<ele>856.343699676918</ele>
+<name>BaC160</name>
+</rtept>
+<rtept lat="56.8960421972554" lon="-4.47775187323362">
+<ele>846.526541669226</ele>
+<name>BaC161</name>
+</rtept>
+<rtept lat="56.8958504884012" lon="-4.47834989277064">
+<ele>840.367923058966</ele>
+<name>BaC162</name>
+</rtept>
+<rtept lat="56.896113200285" lon="-4.47945492887217">
+<ele>830.440178959631</ele>
+<name>BaC163</name>
+</rtept>
+<rtept lat="56.8961274008748" lon="-4.4809759785644">
+<ele>831.965517378483</ele>
+<name>BaC164</name>
+</rtept>
+<rtept lat="56.8966031175112" lon="-4.4815089959778">
+<ele>832.682920868086</ele>
+<name>BaC165</name>
+</rtept>
+<rtept lat="56.8968942247037" lon="-4.4824450265574">
+<ele>824.934013676086</ele>
+<name>BaC166</name>
+</rtept>
+<rtept lat="56.8982574281998" lon="-4.48446009238839">
+<ele>861.314308564003</ele>
+<name>BaC167</name>
+</rtept>
+<rtept lat="56.8983142272658" lon="-4.48501911065202">
+<ele>871.498000180843</ele>
+<name>BaC168</name>
+</rtept>
+<rtept lat="56.8985698219946" lon="-4.48534412126884">
+<ele>885.6658959949</ele>
+<name>BaC169</name>
+</rtept>
+<rtept lat="56.899606382686" lon="-4.4848371047056">
+<ele>905.083068463766</ele>
+<name>BaC170</name>
+</rtept>
+<rtept lat="56.8997057774051" lon="-4.48504511150097">
+<ele>909.086155282776</ele>
+<name>BaC171</name>
+</rtept>
+<rtept lat="56.8997925433447" lon="-4.48697868175958">
+<ele>887.111347770622</ele>
+<name>BaC172</name>
+</rtept>
+<rtept lat="56.8999274354415" lon="-4.48719968897942">
+<ele>880.317646742939</ele>
+<name>BaC173</name>
+</rtept>
+<rtept lat="56.8997002484714" lon="-4.48753770002196">
+<ele>874.044878283656</ele>
+<name>BaC174</name>
+</rtept>
+<rtept lat="56.8995724551935" lon="-4.48825272338178">
+<ele>859.739376357862</ele>
+<name>BaC175</name>
+</rtept>
+<rtept lat="56.8998919375684" lon="-4.49005978241866">
+<ele>846.623559203814</ele>
+<name>BaC176</name>
+</rtept>
+<rtept lat="56.8996789496222" lon="-4.49187984187873">
+<ele>823.723651858606</ele>
+<name>BaC177</name>
+</rtept>
+<rtept lat="56.8992987417665" lon="-4.4924969177396">
+<ele>809.976353490446</ele>
+<name>BaC178</name>
+</rtept>
+<rtept lat="56.8990857504377" lon="-4.49358895341541">
+<ele>791.872324616975</ele>
+<name>BaC179</name>
+</rtept>
+<rtept lat="56.8984680687149" lon="-4.49522700693038">
+<ele>760.773932369217</ele>
+<name>BaC180</name>
+</rtept>
+<rtept lat="56.8978361768431" lon="-4.49595503071467">
+<ele>743.690207608599</ele>
+<name>BaC181</name>
+</rtept>
+<rtept lat="56.8975592770367" lon="-4.49676105704705">
+<ele>730.514346911666</ele>
+<name>BaC182</name>
+</rtept>
+<rtept lat="56.8972113743702" lon="-4.49726807361151">
+<ele>717.95190207297</ele>
+<name>BaC183</name>
+</rtept>
+<rtept lat="56.8969841708796" lon="-4.49728107403598">
+<ele>713.428177331264</ele>
+<name>BaC184</name>
+</rtept>
+<rtept lat="56.8960327412542" lon="-4.49962115048504">
+<ele>666.953092573235</ele>
+<name>BaC185</name>
+</rtept>
+<rtept lat="56.8956724408238" lon="-4.49961681560387">
+<ele>657.147021324747</ele>
+<name>BaC186</name>
+</rtept>
+<rtept lat="56.894990798126" lon="-4.50053984575902">
+<ele>633.714590990411</ele>
+<name>BaC187</name>
+</rtept>
+<rtept lat="56.8945008597545" lon="-4.50165788228503">
+<ele>612.904656367749</ele>
+<name>BaC188</name>
+</rtept>
+<rtept lat="56.8941316265912" lon="-4.50204789502675">
+<ele>600.214371375118</ele>
+<name>BaC189</name>
+</rtept>
+<rtept lat="56.8929457954059" lon="-4.50406296085771">
+<ele>560.527459626366</ele>
+<name>BaC190</name>
+</rtept>
+<rtept lat="56.8924913351551" lon="-4.50445297359943">
+<ele>548.857009874378</ele>
+<name>BaC191</name>
+</rtept>
+<rtept lat="56.8910853137472" lon="-4.50694905514592">
+<ele>509.492132661026</ele>
+<name>BaC192</name>
+</rtept>
+<rtept lat="56.890292" lon="-4.509457">
+<ele>481.6</ele>
+<name>BaC193</name>
+</rtept>
+<rtept lat="56.890456" lon="-4.511002">
+<ele>471.4</ele>
+<name>BaC194</name>
+</rtept>
+<rtept lat="56.890265" lon="-4.513845">
+<ele>451.8</ele>
+<name>BaC195</name>
+</rtept>
+<rtept lat="56.890601" lon="-4.516108">
+<ele>436.4</ele>
+<name>BaC196</name>
+</rtept>
+<rtept lat="56.891421" lon="-4.518997">
+<ele>404.6</ele>
+<name>BaC197</name>
+</rtept>
+<rtept lat="56.891669" lon="-4.519368">
+<ele>399.4</ele>
+<name>BaC198</name>
+</rtept>
+<rtept lat="56.892364" lon="-4.521311">
+<ele>378</ele>
+<name>BaC199</name>
+</rtept>
+<rtept lat="56.892657" lon="-4.521889">
+<ele>372</ele>
+<name>BaC200</name>
+</rtept>
+<rtept lat="56.893855" lon="-4.522824">
+<ele>361.6</ele>
+<name>BaC201</name>
+</rtept>
+<rtept lat="56.895098" lon="-4.523509">
+<ele>356.4</ele>
+<name>BaC202</name>
+</rtept>
+<rtept lat="56.895733" lon="-4.524473">
+<ele>354</ele>
+<name>BaC203</name>
+</rtept>
+<rtept lat="56.897" lon="-4.524611">
+<ele>353.2</ele>
+<name>BaC204</name>
+</rtept>
+<rtept lat="56.897556" lon="-4.524897">
+<ele>353.2</ele>
+<name>BaC205</name>
+</rtept>
+<rtept lat="56.897986" lon="-4.525964">
+<ele>353.4</ele>
+<name>BaC206</name>
+</rtept>
+<rtept lat="56.897829" lon="-4.526905">
+<ele>354.6</ele>
+<name>BaC207</name>
+</rtept>
+<rtept lat="56.897166" lon="-4.528055">
+<ele>356</ele>
+<name>BaC208</name>
+</rtept>
+<rtept lat="56.896796" lon="-4.528364">
+<ele>357.2</ele>
+<name>BaC209</name>
+</rtept>
+<rtept lat="56.896767" lon="-4.529039">
+<ele>357</ele>
+<name>BaC210</name>
+</rtept>
+<rtept lat="56.896388" lon="-4.530066">
+<ele>357.4</ele>
+<name>BaC211</name>
+</rtept>
+<rtept lat="56.895624" lon="-4.531264">
+<ele>358</ele>
+<name>BaC212</name>
+</rtept>
+<rtept lat="56.894862" lon="-4.533921">
+<ele>359.4</ele>
+<name>BaC213</name>
+</rtept>
+<rtept lat="56.894271" lon="-4.534772">
+<ele>360.4</ele>
+<name>BaC214</name>
+</rtept>
+<rtept lat="56.893728" lon="-4.53705">
+<ele>360</ele>
+<name>BaC215</name>
+</rtept>
+<rtept lat="56.893562" lon="-4.538777">
+<ele>359.6</ele>
+<name>BaC216</name>
+</rtept>
+<rtept lat="56.893303" lon="-4.539645">
+<ele>358.4</ele>
+<name>BaC217</name>
+</rtept>
+<rtept lat="56.893511" lon="-4.542067">
+<ele>354.6</ele>
+<name>BaC218</name>
+</rtept>
+<rtept lat="56.893758" lon="-4.542896">
+<ele>353</ele>
+<name>BaC219</name>
+</rtept>
+<rtept lat="56.894582" lon="-4.544131">
+<ele>350.2</ele>
+<name>BaC220</name>
+</rtept>
+<rtept lat="56.89557" lon="-4.5472">
+<ele>343.2</ele>
+<name>BaC221</name>
+</rtept>
+<rtept lat="56.895896" lon="-4.548613">
+<ele>340.2</ele>
+<name>BaC222</name>
+</rtept>
+<rtept lat="56.896128" lon="-4.551044">
+<ele>333.8</ele>
+<name>BaC223</name>
+</rtept>
+<rtept lat="56.895793" lon="-4.553235">
+<ele>327.8</ele>
+<name>BaC224</name>
+</rtept>
+<rtept lat="56.89593" lon="-4.554293">
+<ele>325.6</ele>
+<name>BaC225</name>
+</rtept>
+<rtept lat="56.896107" lon="-4.55462">
+<ele>325</ele>
+<name>BaC226</name>
+</rtept>
+<rtept lat="56.897105" lon="-4.55538">
+<ele>319.4</ele>
+<name>BaC227</name>
+</rtept>
+<rtept lat="56.898799" lon="-4.556173">
+<ele>309.8</ele>
+<name>BaC228</name>
+</rtept>
+<rtept lat="56.899458" lon="-4.557227">
+<ele>306.6</ele>
+<name>BaC229</name>
+</rtept>
+<rtept lat="56.900436" lon="-4.558093">
+<ele>303.6</ele>
+<name>BaC230</name>
+</rtept>
+<rtept lat="56.90128" lon="-4.558481">
+<ele>300.2</ele>
+<name>BaC231</name>
+</rtept>
+<rtept lat="56.902235" lon="-4.558478">
+<ele>298.8</ele>
+<name>BaC232</name>
+</rtept>
+<rtept lat="56.903663" lon="-4.557427">
+<ele>296.2</ele>
+<name>BaC233</name>
+</rtept>
+<rtept lat="56.9047" lon="-4.557672">
+<ele>292.2</ele>
+<name>BaC234</name>
+</rtept>
+<rtept lat="56.90472" lon="-4.557833">
+<ele>291.8</ele>
+<name>BaC235</name>
+</rtept>
+<rtept lat="56.90428" lon="-4.558808">
+<ele>285.2</ele>
+<name>BaC236</name>
+</rtept>
+<rtept lat="56.904069" lon="-4.559896">
+<ele>276.8</ele>
+<name>BaC237</name>
+</rtept>
+<rtept lat="56.904072" lon="-4.564629">
+<ele>270.6</ele>
+<name>BaC238</name>
+</rtept>
+<rtept lat="56.904193" lon="-4.565052">
+<ele>269.8</ele>
+<name>BaC239</name>
+</rtept>
+<rtept lat="56.904896" lon="-4.565747">
+<ele>268.8</ele>
+<name>BaC240</name>
+</rtept>
+<rtept lat="56.905344" lon="-4.56579">
+<ele>268</ele>
+<name>BaC241</name>
+</rtept>
+<rtept lat="56.906184" lon="-4.565399">
+<ele>267.6</ele>
+<name>BaC242</name>
+</rtept>
+<rtept lat="56.907318" lon="-4.56578">
+<ele>266.8</ele>
+<name>BaC243</name>
+</rtept>
+<rtept lat="56.9082070425343" lon="-4.56766132343694">
+<ele>261.175323282576</ele>
+<name>BaC244</name>
+</rtept>
+<rtept lat="56.9089987782528" lon="-4.56866851715244">
+<ele>259.214235595552</ele>
+<name>BaC245</name>
+</rtept>
+<rtept lat="56.909588" lon="-4.569134">
+<ele>263.6</ele>
+<name>BaC246</name>
+</rtept>
+<rtept lat="56.909839" lon="-4.569659">
+<ele>263</ele>
+<name>BaC247</name>
+</rtept>
+<rtept lat="56.910353" lon="-4.571843">
+<ele>256</ele>
+<name>BaC248</name>
+</rtept>
+<rtept lat="56.9103070696885" lon="-4.57252382273686">
+<ele>255.675261399409</ele>
+<name>BaC249</name>
+</rtept>
+<rtept lat="56.9099052723956" lon="-4.57370530252076">
+<ele>253.76181732802</ele>
+<name>BaC250</name>
+</rtept>
+<rtept lat="56.909936" lon="-4.574639">
+<ele>255.4</ele>
+<name>BaC251</name>
+</rtept>
+<rtept lat="56.910297" lon="-4.575058">
+<ele>254.8</ele>
+<name>BaC252</name>
+</rtept>
+<rtept lat="56.910743" lon="-4.576038">
+<ele>254.2</ele>
+<name>BaC253</name>
+</rtept>
+<rtept lat="56.91173" lon="-4.576418">
+<ele>254.4</ele>
+<name>BaC254</name>
+</rtept>
+<rtept lat="56.912243" lon="-4.575009">
+<ele>258</ele>
+<name>BaC255</name>
+</rtept>
+</rte>
+</gpx>
